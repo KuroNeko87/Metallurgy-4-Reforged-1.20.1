@@ -3,12 +3,12 @@
 ## 1. What this environment can and can't do
 
 The audit ran in a Linux cloud workspace that:
-- **can** read the source, the 1.12.2 reference, the built jar and the logs/config files staged from Eric's machine, and run Python validators and a Java *parser*;
+- **can** read the source, the 1.12.2 reference, the built jar and the logs/config files staged from KuroNeko87's machine, and run Python validators and a Java *parser*;
 - **cannot** run Minecraft, Gradle with ForgeGradle, a dedicated server or GameTests (no game runtime, and the network is limited to package registries).
 
 So, as the spec requires, **no runtime test was performed by the auditor.** Every "Runtime" status in these reports comes from one of two sources:
-1. **Log evidence** from Eric's dev client: `run/logs/latest.log` and `debug.log` of 29 Nov 2026, 00:34–00:48, Forge 47.3.0, with JEI 15.20.0.130, Spartan Weaponry 3.2.1, Tinkers' Construct 3.11.2.166 and Mantle 1.11.97, the M8 build; plus `2026-11-29-1.log.gz`.
-2. **Eric's manual in-game testing** reported during the milestones (M1–M7 confirmed; specific bug reports fixed along the way).
+1. **Log evidence** from KuroNeko87's dev client: `run/logs/latest.log` and `debug.log` of 29 Nov 2026, 00:34–00:48, Forge 47.3.0, with JEI 15.20.0.130, Spartan Weaponry 3.2.1, Tinkers' Construct 3.11.2.166 and Mantle 1.11.97, the M8 build; plus `2026-11-29-1.log.gz`.
+2. **KuroNeko87's manual in-game testing** reported during the milestones (M1–M7 confirmed; specific bug reports fixed along the way).
 
 ## 2. Log analysis (`latest.log`, M8 build)
 
@@ -55,9 +55,9 @@ Limit: this log predates **M9** (the build that added `recipes/compat/*`). M9 da
 - Class-by-class review of the networking, capability, machines, gadgets' persistent data, worldgen data, side separation and build files.
 - Comparison of every 1.12.2 config option and handler with its port (01, PAR-010).
 - An alloy tier comparison computed from materials.json and the alloy recipes (PAR-006).
-- Java syntax parse of the changed sources (compilation itself was done by Eric's Gradle build).
+- Java syntax parse of the changed sources (compilation itself was done by KuroNeko87's Gradle build).
 
-## 5. Proposed test plan (to run on Eric's machine)
+## 5. Proposed test plan (to run on KuroNeko87's machine)
 
 These are ordered by value. T-01 to T-04 should run **before** any remediation, to give a baseline, and again after.
 

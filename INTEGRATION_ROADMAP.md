@@ -5,11 +5,11 @@ Date: 2026-12-02
 
 ## 0. Scope decision
 
-The spec lists six integrations: JEI, Farmer's Delight, Legendary Survival Overhaul, Ponder, Epic Fight and Better Combat. Eric said:
+The spec lists six integrations: JEI, Farmer's Delight, Legendary Survival Overhaul, Ponder, Epic Fight and Better Combat. KuroNeko87 said:
 
 > "Ignore the epic fight compat, I dont think combat overhaul needs compat either"
 
-Eric later added: "ponder not needed either".
+KuroNeko87 later added: "ponder not needed either".
 
 I read that as dropping **Ponder (spec phase 5)**, **Epic Fight (spec phase 6)** and **Better Combat (spec phase 7)**. They get no code, no dependencies, no data and no tests. In the `integration/` docs, their files become one-paragraph "not applicable" notes, so the numbering stays as the spec has it.
 
@@ -124,7 +124,7 @@ LSO is fully data-driven, so this integration is **JSON only, with no Java and n
 
 ### 3.4 Ponder: excluded
 
-Eric said "ponder not needed either". There will be no plugin, no schematics and no Ponder or Flywheel dependency.
+KuroNeko87 said "ponder not needed either". There will be no plugin, no schematics and no Ponder or Flywheel dependency.
 
 ## 4. Phases and checkpoints
 
@@ -134,7 +134,7 @@ Eric said "ponder not needed either". There will be no plugin, no schematics and
 | 2 | JEI enhancements | `jei: click areas, transfer, paragon, anvil` |
 | 3 | FD knives + tags + heat sources | `fd: knives and heat sources` |
 | 4 | LSO data | `lso: temperature data` |
-| 5/6/7 | Ponder, Epic Fight, Better Combat | not applicable (Eric's decision) |
+| 5/6/7 | Ponder, Epic Fight, Better Combat | not applicable (KuroNeko87's decision) |
 | final | `integration/00–15` docs, NOTICE, validate_data.py extended for the new JSON | `docs: integration docs` |
 
 The `integration/` docs are numbered 00–15 as the spec asks. The Ponder, Epic Fight and Better Combat files will contain only a "not applicable, excluded by maintainer" note.

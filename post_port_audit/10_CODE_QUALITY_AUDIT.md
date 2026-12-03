@@ -31,7 +31,7 @@ Structure: the package layout follows features (`machine`, `effect/{armor,weapon
   - "M4" is still unchecked (`- [ ] M4`), although 4a–4c are all checked.
   - "Later / optional: Tinkers 3, Spartan Weaponry and other integrations" is unchecked, although M7 and M8 are done.
   - "Not ported yet: retrogen, fluids (molten metals), alloy dust tier tooltip, iron/gold dusts": molten metals (M8) and iron/gold dusts (M2.5) are done.
-- **Fix:** update the list and add the findings that Eric accepts as known gaps (PAR-001…008).
+- **Fix:** update the list and add the findings that KuroNeko87 accepts as known gaps (PAR-001…008).
 
 ### CQ-003: Inline fully qualified class names
 - **Severity:** Informational

@@ -49,7 +49,7 @@ The documented approximations (PORTING.md M2) are the following. They are delibe
   - (a) Add a custom `PlacementModifier` that checks `ServerLevel.structureManager().getStructureWithPieceAt` or the nearest fortress start within 90 blocks. This needs care, because structure references are only reliable during the `underground_ores` step for already-referenced starts.
   - (b) Add a second placed feature restricted to `#minecraft:is_nether` that is weighted heavily in fortress-adjacent biomes. This is not equivalent.
   - (c) Accept the change and document it.
-  - **Recommendation:** (a) if Eric wants parity, otherwise (c).
+  - **Recommendation:** (a) if KuroNeko87 wants parity, otherwise (c).
 - **Validation:** count sanguinite ores within 90 blocks of fortresses compared with elsewhere.
 
 ### WG-004: No retrogen

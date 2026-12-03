@@ -39,12 +39,12 @@ No Critical findings: nothing found crashes, corrupts saves or opens an exploit.
 
 | Status | Findings |
 |---|---|
-| Confirmed through runtime testing (Eric's 29 Nov log) | RES-001, RES-002 |
+| Confirmed through runtime testing (KuroNeko87's 29 Nov log) | RES-001, RES-002 |
 | Confirmed through static analysis | most findings (source review against 1.12.2, jar and JSON validation) |
 | Probable but requires testing | CS-002, CS-003, CMP-002, WG-001, PRF-001, PRF-004 |
 | Unverified | CS-001, CMP-001, PAR-009 |
 
-**The auditor could not run the game.** All runtime evidence comes from Eric's logs and his milestone testing (12_TESTING_RESULTS).
+**The auditor could not run the game.** All runtime evidence comes from KuroNeko87's logs and his milestone testing (12_TESTING_RESULTS).
 
 ## Top risks
 
@@ -56,7 +56,7 @@ No Critical findings: nothing found crashes, corrupts saves or opens an exploit.
 
 ## Intentional changes (not defects)
 
-These are documented in PORTING.md and confirmed by Eric during the port:
+These are documented in PORTING.md and confirmed by KuroNeko87 during the port:
 - raw-ore drops with Dynamic Raw Ores textures;
 - vanilla copper;
 - iron/gold dust;

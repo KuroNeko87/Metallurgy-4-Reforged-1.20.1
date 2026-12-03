@@ -1,8 +1,8 @@
 # 13: Remediation roadmap
 
-**Status: approved by Eric on 2 Dec 2026 (all phases; WG-003 "port the rule"; PAR-001 "when the mob is spawned"; issue tracker https://github.com/KuroNeko87). Implemented; see 14_REMEDIATION_RESULTS.md.**
+**Status: approved by KuroNeko87 on 2 Dec 2026 (all phases; WG-003 "port the rule"; PAR-001 "when the mob is spawned"; issue tracker https://github.com/KuroNeko87). Implemented; see 14_REMEDIATION_RESULTS.md.**
 
-"Mandatory" means a defect, a loss of original functionality, a licence obligation, or a test that has to pass before calling the port release-ready. "Optional" means improvements, modernisation, or low-impact parity that Eric may choose to skip. Effort: S = under an hour, M = a few hours, L = a day or more (including testing).
+"Mandatory" means a defect, a loss of original functionality, a licence obligation, or a test that has to pass before calling the port release-ready. "Optional" means improvements, modernisation, or low-impact parity that KuroNeko87 may choose to skip. Effort: S = under an hour, M = a few hours, L = a day or more (including testing).
 
 ## Phase 0: Test baseline (mandatory, no gameplay code)
 
@@ -79,7 +79,7 @@ Do these first, so later fixes can be judged against a known state.
 | CMP-004 (EnderIO, IF, ProjectE, Chisel, CraftTweaker, Silent's Gems) | Not needed for core gameplay. Each can be added later as data-only, optional recipes |
 | REG-001 | 1.12.2 worlds can't be upgraded. Nothing to remap |
 
-## Decisions needed from Eric
+## Decisions needed from KuroNeko87
 
 1. **PAR-006:** should the alloy "Tier" tooltip match 1.12.2 (max ore tier of the ingredients: steel 1, tartarite 6) or keep the current tool-tier values (steel 3, tartarite 7)?
 2. **WG-003:** implement the 1.12.2 "sanguinite near fortresses" rule (a custom placement modifier), or accept flat Nether-wide sanguinite and document it?

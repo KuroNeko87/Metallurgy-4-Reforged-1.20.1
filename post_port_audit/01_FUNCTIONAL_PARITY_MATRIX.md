@@ -1,6 +1,6 @@
 # 01: Functional parity matrix
 
-Reference: the 1.12.2 source (`it.hurts.metallurgy_reforged`, resources under `assets/metallurgy`). Intentional changes are taken from `PORTING.md` and the decisions Eric made during the port (raw ores, vanilla copper, iron/gold dust, optional integrations).
+Reference: the 1.12.2 source (`it.hurts.metallurgy_reforged`, resources under `assets/metallurgy`). Intentional changes are taken from `PORTING.md` and the decisions KuroNeko87 made during the port (raw ores, vanilla copper, iron/gold dust, optional integrations).
 
 Status legend: **Ported** = same behaviour, **Changed** = deliberate, documented change, **Partial**, **Missing**, **Removed** = deliberately dropped, **N/A** = no 1.20.1 equivalent needed.
 
@@ -12,9 +12,9 @@ Status legend: **Ported** = same behaviour, **Changed** = deliberate, documented
 |---|---|---|---|
 | 49 metals (stats from `materials.json`, user override in `config/`) | Ported | Runtime (user, M1) | Same loader idea: `MaterialLoader`, `config/metallurgy/materials.json` |
 | Ingots, nuggets, dusts per metal | Ported | Runtime (M1) | |
-| Copper as a Metallurgy metal | Changed | Runtime | Vanilla copper ingot/ore/block used. Metallurgy keeps copper dust, nuggets, decorative blocks, tools and armour (Eric's decision) |
+| Copper as a Metallurgy metal | Changed | Runtime | Vanilla copper ingot/ore/block used. Metallurgy keeps copper dust, nuggets, decorative blocks, tools and armour (KuroNeko87's decision) |
 | Iron and gold dust | Changed (added) | Runtime | 1.12.2 had none. Added on request |
-| Ores (stone, nether, end) | Changed | Runtime (M2) | Deepslate variants added. Ores drop raw ores like vanilla (Eric's decision), with silk touch and Fortune |
+| Ores (stone, nether, end) | Changed | Runtime (M2) | Deepslate variants added. Ores drop raw ores like vanilla (KuroNeko87's decision), with silk touch and Fortune |
 | Raw ores and raw ore blocks | Changed (added) | Runtime (M2.5) | Textures from Dynamic Raw Ores (LGPL) |
 | Ore light level 5 for harvest ≥ 5 (`enableOreLight`) | Ported, not configurable | Static | `MetalOreBlock` L29. Config toggle dropped (PAR-010) |
 | Ore particles (`enableOreParticles`, `ParticleOre`) | **Missing** | Static | **PAR-004** |
@@ -149,7 +149,7 @@ Status legend: **Ported** = same behaviour, **Changed** = deliberate, documented
 - **1.20.1:** the alloy tier is the alloy's *tool harvest level*.
 - **Evidence (computed from materials.json + alloying recipes):** angmallen 1→2, black steel 2→3, brass 1→2, bronze 1→2, celenegil 4→5, damascus steel 1→3, desichalkos 5→6, electrum 1→2, haderoth 5→6, hepatizon 2→3, shadow steel 5→6, steel 1→3, tartarite 6→7. Unchanged: amordrine, etherium, inolashite, krik, quicksilver.
 - **Impact:** tooltip only. `tier()` is also used for the tier colour. Tinkers temperature uses `oreHarvest`/tool level separately and is not affected.
-- **Fix:** compute the alloy tier from the alloying recipe inputs (cache it after recipes load), or keep the current values and document them as an intentional change. **This is Eric's decision.** The stale TODO should go either way.
+- **Fix:** compute the alloy tier from the alloying recipe inputs (cache it after recipes load), or keep the current values and document them as an intentional change. **This is KuroNeko87's decision.** The stale TODO should go either way.
 - **Validation:** tooltips of steel (expected 1) and tartarite (expected 6).
 
 ### PAR-007: Ignatius armour water damage lost its custom death message
@@ -164,7 +164,7 @@ Status legend: **Ported** = same behaviour, **Changed** = deliberate, documented
 - **Severity:** Low | **Confidence:** High | **Status:** Static (already listed as "not ported yet" in PORTING.md)
 - **1.12.2:** `WorldTickHandler` + `retrogen` config generated ores in existing chunks.
 - **1.20.1:** adding the mod to an existing world gives ores only in new chunks. Upgrading 1.12.2 worlds is not a realistic path anyway, so this only matters for existing 1.20.1 worlds.
-- **Fix (optional):** chunk-load retrogen keyed by a chunk capability/NBT flag. This is a non-trivial feature with its own corruption risk. **Recommend: document, don't implement** unless Eric wants it.
+- **Fix (optional):** chunk-load retrogen keyed by a chunk capability/NBT flag. This is a non-trivial feature with its own corruption risk. **Recommend: document, don't implement** unless KuroNeko87 wants it.
 
 ### PAR-009: Effect constant parity was only spot-checked
 - **Severity:** Informational | **Status:** Unverified

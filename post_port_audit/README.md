@@ -4,7 +4,7 @@ Audit date: 2 December 2026
 Audited build: `metallurgy_reforged-1.20.1-2.0.0-alpha.1.jar` (built after M9), source tree at `C:\Modding\Minecraft\Metallurgy`
 Functional reference: Davoleo/Metallurgy-4-Reforged, 1.12.2 branch (GPL-3.0)
 
-No production code, data or assets were changed during the audit itself. After Eric approved the roadmap, the fixes were made; 14_REMEDIATION_RESULTS.md records them.
+No production code, data or assets were changed during the audit itself. After KuroNeko87 approved the roadmap, the fixes were made; 14_REMEDIATION_RESULTS.md records them.
 
 | File | Contents |
 |---|---|
@@ -22,7 +22,7 @@ No production code, data or assets were changed during the audit itself. After E
 | 11_BUILD_AND_DEPENDENCY_AUDIT.md | Gradle, mods.toml, jar contents, licences; BLD-* findings |
 | 12_TESTING_RESULTS.md | What was and was not tested, log analysis, proposed test plan |
 | 13_REMEDIATION_ROADMAP.md | Prioritised fixes, mandatory vs optional (approved 2 Dec 2026) |
-| 14_REMEDIATION_RESULTS.md | What was changed for each finding, what still needs testing on Eric's machine |
+| 14_REMEDIATION_RESULTS.md | What was changed for each finding, what still needs testing on KuroNeko87's machine |
 
 Each finding appears once, in the report that owns it. Other reports refer to it by ID.
 

@@ -22,7 +22,7 @@
 |---|---|---|
 | `license` | `GPL-3.0-only` | Matches the original licence |
 | `issueTrackerURL` | `https://github.com/Davoleo/Metallurgy-4-Reforged/issues` | BLD-006 |
-| `authors` / `credits` | Original authors + "1.20.1 port by Eric"; credits for Dynamic Raw Ores (LGPL-2.1), Spartan Weaponry (Apache-2.0), Tinkers' Construct (MIT) | Good. Texts missing from the jar: BLD-002 |
+| `authors` / `credits` | Original authors + "1.20.1 port by KuroNeko87"; credits for Dynamic Raw Ores (LGPL-2.1), Spartan Weaponry (Apache-2.0), Tinkers' Construct (MIT) | Good. Texts missing from the jar: BLD-002 |
 | `minecraft` | `[1.20.1,1.21)` | BLD-003 |
 | `forge` / loader | `[47,)` | BLD-004 |
 | `jei` | optional, `[15.20,)`, CLIENT | OK |
@@ -79,4 +79,4 @@ New mandatory dependencies added by the port: **none.** All integrations are opt
 ### BLD-006: Issue tracker points at the original authors' repository
 - **Severity:** Low | **Status:** Static
 - `mods.toml` `issueTrackerURL` is Davoleo's 1.12.2 repository. Bug reports about this unofficial port would go to the original authors, who don't maintain it.
-- **Fix:** point it at Eric's own repository or tracker, or remove the field until one exists. Keep the original repository link in the description and credits.
+- **Fix:** point it at KuroNeko87's own repository or tracker, or remove the field until one exists. Keep the original repository link in the description and credits.

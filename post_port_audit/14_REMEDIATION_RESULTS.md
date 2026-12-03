@@ -1,6 +1,6 @@
 # 14: Remediation results
 
-Approved by Eric on 2 December 2026:
+Approved by KuroNeko87 on 2 December 2026:
 - all phases;
 - WG-003: port the fortress rule;
 - PAR-001: apply equipment when the mob is spawned;
@@ -15,7 +15,7 @@ The changes are **not compiled or run here**. This environment has no Minecraft/
 - the regenerated resources pass `tools/validate_data.py` with 0 problems;
 - the same validator reports exactly the 102 RES-001 files on the pre-fix tree.
 
-Compilation and every behaviour below have to be confirmed by Eric's `gradlew build` and the test list at the end.
+Compilation and every behaviour below have to be confirmed by KuroNeko87's `gradlew build` and the test list at the end.
 
 ## 1. Results per finding
 
@@ -34,7 +34,7 @@ Compilation and every behaviour below have to be confirmed by Eric's `gradlew bu
 | BLD-003/004 | Fixed | `minecraft [1.20.1,1.20.2)`, `forge [47.3,)`, `spartanweaponry [3.2,4)`, `tconstruct [3.11,4)` |
 | BLD-006 | Fixed | `issueTrackerURL` and the new `displayURL` come from `gradle.properties` (`mod_issue_tracker`, `mod_display_url` = `https://github.com/KuroNeko87`). The description links the original repository. **Update both properties once the repository exists** (e.g. `…/issues`) |
 | CQ-002 | Fixed | PORTING.md status, build notes, generator commit, credits and the known-gaps list are updated |
-| CS-001, CMP-001, CMP-002 | **Open: Eric must test** | See §3 |
+| CS-001, CMP-001, CMP-002 | **Open: KuroNeko87 must test** | See §3 |
 
 ### Recommended (Phase 2)
 
@@ -100,7 +100,7 @@ PAR-008 retrogen, CMP-004 extra integrations, REG-001.
 - **Tools:** `generate_assets.py`, `worldgen.py`, `tinkers.py`, `validate_data.py`, `vanilla_1_20.json`.
 - **Compatibility:** world saves stay compatible (same lamp data format, same capability tags). The network protocol is now version 2, so the client and server need the same build, as before.
 
-## 3. What Eric needs to run
+## 3. What KuroNeko87 needs to run
 
 1. `gradlew build`: **compile check** (nothing here could compile). Send me any errors.
 2. `gradlew runClient` (no integrations):
