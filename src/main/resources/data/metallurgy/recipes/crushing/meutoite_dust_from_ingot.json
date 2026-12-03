@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/meutoite"
+  },
+  "result": {
+    "item": "metallurgy:meutoite_dust"
+  },
+  "experience": 0.0
+}

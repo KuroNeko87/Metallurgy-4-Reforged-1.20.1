@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_amordrine",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_amordrine",
+      "required": false
+    }
+  ]
+}

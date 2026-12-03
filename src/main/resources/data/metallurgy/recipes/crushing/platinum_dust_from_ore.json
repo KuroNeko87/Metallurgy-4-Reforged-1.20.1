@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/platinum"
+  },
+  "result": {
+    "item": "metallurgy:platinum_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

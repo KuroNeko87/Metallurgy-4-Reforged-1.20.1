@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/ceruclase"
+  },
+  "result": {
+    "item": "metallurgy:ceruclase_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

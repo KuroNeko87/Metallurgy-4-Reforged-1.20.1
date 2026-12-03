@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:nuggets/damascus_steel"
+    }
+  },
+  "result": {
+    "item": "metallurgy:damascus_steel_ingot"
+  }
+}

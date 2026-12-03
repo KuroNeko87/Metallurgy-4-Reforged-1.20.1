@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/shadow_iron"
+  },
+  "result": {
+    "item": "metallurgy:shadow_iron_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

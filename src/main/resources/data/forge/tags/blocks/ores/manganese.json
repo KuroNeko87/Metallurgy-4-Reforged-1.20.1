@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:manganese_deepslate_ore",
+    "metallurgy:manganese_ore"
+  ]
+}

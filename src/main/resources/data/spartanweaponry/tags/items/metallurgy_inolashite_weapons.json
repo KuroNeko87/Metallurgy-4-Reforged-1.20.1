@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:inolashite_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_scythe",
+      "required": false
+    }
+  ]
+}

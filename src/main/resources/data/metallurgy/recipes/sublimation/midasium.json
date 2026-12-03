@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/midasium"
+  },
+  "count": 3,
+  "effect": "minecraft:luck",
+  "duration": 21600,
+  "amplifier": 0
+}

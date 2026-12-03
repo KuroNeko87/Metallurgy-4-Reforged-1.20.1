@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_damascus_steel",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_damascus_steel",
+      "required": false
+    }
+  ]
+}

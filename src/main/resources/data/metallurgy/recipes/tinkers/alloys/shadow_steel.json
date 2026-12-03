@@ -1,0 +1,24 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 180,
+      "tag": "forge:molten_shadow_iron"
+    },
+    {
+      "amount": 90,
+      "tag": "forge:molten_lemurite"
+    }
+  ],
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_shadow_steel"
+  },
+  "temperature": 1100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

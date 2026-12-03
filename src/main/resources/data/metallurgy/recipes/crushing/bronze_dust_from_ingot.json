@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/bronze"
+  },
+  "result": {
+    "item": "metallurgy:bronze_dust"
+  },
+  "experience": 0.0
+}

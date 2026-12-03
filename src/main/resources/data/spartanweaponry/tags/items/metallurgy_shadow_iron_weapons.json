@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:shadow_iron_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_scythe",
+      "required": false
+    }
+  ]
+}

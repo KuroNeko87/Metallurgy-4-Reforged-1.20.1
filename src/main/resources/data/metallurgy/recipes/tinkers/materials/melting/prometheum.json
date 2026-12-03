@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:prometheum",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_prometheum"
+  },
+  "temperature": 600,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/throwing_knife_throwing",
+  "textures": {
+    "layer0": "metallurgy:item/spartan/astral_silver_throwing_knife"
+  }
+}

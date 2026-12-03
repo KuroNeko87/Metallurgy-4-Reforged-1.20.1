@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/raw_deep_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:raw_deep_iron",
+    "count": 9
+  }
+}

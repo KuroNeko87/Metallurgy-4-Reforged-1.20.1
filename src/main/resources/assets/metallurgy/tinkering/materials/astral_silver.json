@@ -1,0 +1,52 @@
+{
+  "color": "FF1D52A3",
+  "fallbacks": [
+    "metal"
+  ],
+  "generator": {
+    "supported_stats": [
+      "tconstruct:head",
+      "tconstruct:handle",
+      "tconstruct:binding",
+      "tconstruct:repair_kit",
+      "tconstruct:limb",
+      "tconstruct:grip"
+    ],
+    "transformer": {
+      "type": "tconstruct:recolor_sprite",
+      "color_mapping": {
+        "type": "tconstruct:grey_to_color",
+        "palette": [
+          {
+            "grey": 0,
+            "color": "FF000000"
+          },
+          {
+            "grey": 63,
+            "color": "FF0D2468"
+          },
+          {
+            "grey": 102,
+            "color": "FF0C397C"
+          },
+          {
+            "grey": 140,
+            "color": "FF2171BC"
+          },
+          {
+            "grey": 178,
+            "color": "FF2D9FDE"
+          },
+          {
+            "grey": 216,
+            "color": "FF98F2F2"
+          },
+          {
+            "grey": 255,
+            "color": "FFD7F4EF"
+          }
+        ]
+      }
+    }
+  }
+}

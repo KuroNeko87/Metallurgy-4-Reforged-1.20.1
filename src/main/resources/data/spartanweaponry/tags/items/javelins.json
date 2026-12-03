@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_javelin",
+      "required": false
+    }
+  ]
+}

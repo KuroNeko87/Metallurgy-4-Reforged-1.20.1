@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/oureclase"
+  },
+  "result": {
+    "item": "metallurgy:oureclase_dust"
+  },
+  "experience": 0.0
+}

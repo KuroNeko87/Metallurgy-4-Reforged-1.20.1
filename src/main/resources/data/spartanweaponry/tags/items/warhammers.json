@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_warhammer",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 121,
+      "melee_attack": 2.4,
+      "mining_speed": 4.7,
+      "mining_tier": "metallurgy:prometheum"
+    },
+    "tconstruct:handle": {
+      "durability": -0.09,
+      "melee_damage": 0.06,
+      "melee_speed": 0.0,
+      "mining_speed": -0.05
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": -0.08,
+      "draw_speed": -0.06,
+      "durability": 121,
+      "velocity": 0.06
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.09,
+      "melee_damage": 2.4
+    }
+  }
+}

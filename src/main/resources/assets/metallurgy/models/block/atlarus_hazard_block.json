@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "metallurgy:block/atlarus_hazard_block"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:brass_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_scythe",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:vyroxeres",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_vyroxeres"
+  },
+  "temperature": 1000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

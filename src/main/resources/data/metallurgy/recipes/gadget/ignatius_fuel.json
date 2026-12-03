@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "metallurgy:thermite_dust"
+    },
+    {
+      "tag": "forge:dusts/ignatius"
+    },
+    {
+      "tag": "forge:dusts/phosphorus"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:ignatius_fuel"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "tag": "forge:storage_blocks/raw_vulcanite"
+    }
+  },
+  "output": {
+    "item": "metallurgy:vulcanite_dust",
+    "count": 12
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

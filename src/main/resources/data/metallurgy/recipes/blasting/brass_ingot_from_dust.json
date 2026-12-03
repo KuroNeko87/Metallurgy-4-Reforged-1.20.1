@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/brass"
+  },
+  "result": "metallurgy:brass_ingot",
+  "experience": 0.6,
+  "cookingtime": 100
+}

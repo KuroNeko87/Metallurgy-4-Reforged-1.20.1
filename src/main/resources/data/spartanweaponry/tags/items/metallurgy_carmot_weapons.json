@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:carmot_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_scythe",
+      "required": false
+    }
+  ]
+}

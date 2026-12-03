@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:oureclase_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_scythe",
+      "required": false
+    }
+  ]
+}

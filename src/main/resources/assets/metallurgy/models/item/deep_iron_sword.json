@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "metallurgy:item/tools/deep_iron_sword"
+  }
+}

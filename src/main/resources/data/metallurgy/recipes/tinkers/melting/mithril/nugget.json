@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/mithril"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_mithril"
+  },
+  "temperature": 1000,
+  "time": 20,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/mithril"
+    }
+  ]
+}

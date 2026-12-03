@@ -1,0 +1,16 @@
+{
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:dense"
+      }
+    ]
+  },
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:ductile"
+    }
+  ]
+}

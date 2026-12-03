@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:vyroxeres_pickaxe"
+  },
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_vyroxeres",
+    "unit_size": 10
+  },
+  "temperature": 1000,
+  "time": 85,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ICI",
+    "CDC",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/shadow_iron"
+    },
+    "D": {
+      "item": "metallurgy:bimetal_structure_block"
+    },
+    "C": {
+      "item": "minecraft:chiseled_stone_bricks"
+    }
+  },
+  "result": {
+    "item": "metallurgy:shadow_iron_engraved_block",
+    "count": 32
+  }
+}

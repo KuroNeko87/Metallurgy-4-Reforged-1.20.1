@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:ores/manganese"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "metallurgy:manganese_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "metallurgy:manganese_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

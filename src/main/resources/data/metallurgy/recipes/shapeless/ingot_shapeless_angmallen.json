@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/angmallen"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:angmallen_ingot",
+    "count": 9
+  }
+}

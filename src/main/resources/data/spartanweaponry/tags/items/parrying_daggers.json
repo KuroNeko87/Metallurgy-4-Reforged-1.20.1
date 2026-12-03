@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_parrying_dagger",
+      "required": false
+    }
+  ]
+}

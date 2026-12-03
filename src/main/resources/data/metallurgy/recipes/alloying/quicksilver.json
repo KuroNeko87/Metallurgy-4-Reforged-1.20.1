@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/silver"
+        },
+        {
+          "tag": "forge:dusts/silver"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/astral_silver"
+        },
+        {
+          "tag": "forge:dusts/astral_silver"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:quicksilver_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

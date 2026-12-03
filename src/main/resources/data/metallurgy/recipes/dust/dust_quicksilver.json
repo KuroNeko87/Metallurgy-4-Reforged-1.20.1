@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/astral_silver"
+    },
+    {
+      "tag": "forge:dusts/silver"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:quicksilver_dust",
+    "count": 2
+  }
+}

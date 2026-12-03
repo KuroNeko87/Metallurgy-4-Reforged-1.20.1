@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "tag": "forge:ingots/atlarus"
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "tag": "forge:ingots/adamantine"
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/tartarite"
+      },
+      "count": 1
+    }
+  ],
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

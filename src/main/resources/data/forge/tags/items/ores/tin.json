@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:tin_deepslate_ore",
+    "metallurgy:tin_ore"
+  ]
+}

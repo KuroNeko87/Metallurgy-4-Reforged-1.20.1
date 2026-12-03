@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/gold"
+  },
+  "result": {
+    "item": "metallurgy:gold_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

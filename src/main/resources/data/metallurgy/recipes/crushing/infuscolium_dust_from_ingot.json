@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/infuscolium"
+  },
+  "result": {
+    "item": "metallurgy:infuscolium_dust"
+  },
+  "experience": 0.0
+}

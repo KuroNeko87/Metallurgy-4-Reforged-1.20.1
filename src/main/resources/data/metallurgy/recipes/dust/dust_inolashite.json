@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/ceruclase"
+    },
+    {
+      "tag": "forge:dusts/alduorite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:inolashite_dust",
+    "count": 2
+  }
+}

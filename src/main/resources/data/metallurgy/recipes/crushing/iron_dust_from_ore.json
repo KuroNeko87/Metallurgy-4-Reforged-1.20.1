@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/iron"
+  },
+  "result": {
+    "item": "metallurgy:iron_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

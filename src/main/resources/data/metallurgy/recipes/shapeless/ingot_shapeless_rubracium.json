@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/rubracium"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:rubracium_ingot",
+    "count": 9
+  }
+}

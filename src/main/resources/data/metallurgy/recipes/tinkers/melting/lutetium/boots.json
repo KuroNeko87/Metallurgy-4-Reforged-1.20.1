@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:lutetium_boots"
+  },
+  "result": {
+    "amount": 360,
+    "tag": "forge:molten_lutetium",
+    "unit_size": 10
+  },
+  "temperature": 1100,
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

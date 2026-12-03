@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:nuggets/shadow_steel"
+    }
+  },
+  "result": {
+    "item": "metallurgy:shadow_steel_ingot"
+  }
+}

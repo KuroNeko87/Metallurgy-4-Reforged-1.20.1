@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/ceruclase"
+  },
+  "result": "metallurgy:ceruclase_ingot",
+  "experience": 0.6,
+  "cookingtime": 100
+}

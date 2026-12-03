@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:kalendrite_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_scythe",
+      "required": false
+    }
+  ]
+}

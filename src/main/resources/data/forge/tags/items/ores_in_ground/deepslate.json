@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:adamantine_deepslate_ore",
+    "metallurgy:astral_silver_deepslate_ore",
+    "metallurgy:atlarus_deepslate_ore",
+    "metallurgy:carmot_deepslate_ore",
+    "metallurgy:deep_iron_deepslate_ore",
+    "metallurgy:infuscolium_deepslate_ore",
+    "metallurgy:manganese_deepslate_ore",
+    "metallurgy:mithril_deepslate_ore",
+    "metallurgy:orichalcum_deepslate_ore",
+    "metallurgy:osmium_deepslate_ore",
+    "metallurgy:oureclase_deepslate_ore",
+    "metallurgy:phosphorite_deepslate_ore",
+    "metallurgy:platinum_deepslate_ore",
+    "metallurgy:potash_deepslate_ore",
+    "metallurgy:prometheum_deepslate_ore",
+    "metallurgy:rubracium_deepslate_ore",
+    "metallurgy:silver_deepslate_ore",
+    "metallurgy:sulfur_deepslate_ore",
+    "metallurgy:tin_deepslate_ore",
+    "metallurgy:zinc_deepslate_ore"
+  ]
+}

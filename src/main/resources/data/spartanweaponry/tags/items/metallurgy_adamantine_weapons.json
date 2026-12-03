@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_scythe",
+      "required": false
+    }
+  ]
+}

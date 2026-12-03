@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/bronze"
+      },
+      "count": 2
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/damascus_steel"
+      },
+      "count": 3
+    }
+  ],
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

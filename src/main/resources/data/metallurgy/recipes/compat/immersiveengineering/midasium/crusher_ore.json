@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/midasium"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:dusts/midasium"
+    },
+    "count": 2
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

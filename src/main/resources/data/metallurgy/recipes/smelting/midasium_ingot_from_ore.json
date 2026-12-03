@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/midasium"
+  },
+  "result": "metallurgy:midasium_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

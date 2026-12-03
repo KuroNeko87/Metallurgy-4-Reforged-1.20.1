@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/electrum"
+  },
+  "result": {
+    "item": "metallurgy:electrum_dust"
+  },
+  "experience": 0.0
+}

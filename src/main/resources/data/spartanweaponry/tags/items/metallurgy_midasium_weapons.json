@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:midasium_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_scythe",
+      "required": false
+    }
+  ]
+}

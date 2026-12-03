@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/osmium"
+    },
+    {
+      "tag": "forge:dusts/lutetium"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:krik_dust",
+    "count": 2
+  }
+}

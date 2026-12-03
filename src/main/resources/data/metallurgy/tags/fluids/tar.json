@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:flowing_tar",
+    "metallurgy:tar"
+  ]
+}

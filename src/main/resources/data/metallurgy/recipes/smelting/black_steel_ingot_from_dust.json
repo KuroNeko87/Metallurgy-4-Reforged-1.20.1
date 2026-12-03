@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/black_steel"
+  },
+  "result": "metallurgy:black_steel_ingot",
+  "experience": 0.6,
+  "cookingtime": 200
+}

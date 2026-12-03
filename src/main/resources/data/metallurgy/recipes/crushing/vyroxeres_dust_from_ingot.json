@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/vyroxeres"
+  },
+  "result": {
+    "item": "metallurgy:vyroxeres_dust"
+  },
+  "experience": 0.0
+}

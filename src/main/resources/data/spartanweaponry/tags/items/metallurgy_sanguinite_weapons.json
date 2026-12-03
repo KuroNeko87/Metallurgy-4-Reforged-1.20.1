@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:sanguinite_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_scythe",
+      "required": false
+    }
+  ]
+}

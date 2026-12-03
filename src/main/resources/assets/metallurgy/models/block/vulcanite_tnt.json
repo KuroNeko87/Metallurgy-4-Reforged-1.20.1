@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "metallurgy:block/vtnt_bottom",
+    "top": "metallurgy:block/vtnt_top",
+    "side": "metallurgy:block/vtnt_front"
+  }
+}

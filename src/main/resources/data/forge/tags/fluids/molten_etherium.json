@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_etherium",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_etherium",
+      "required": false
+    }
+  ]
+}

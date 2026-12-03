@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 3000,
+  "input": {
+    "tag": "forge:ingots/atlarus"
+  },
+  "result": {
+    "tag": "forge:dusts/atlarus"
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

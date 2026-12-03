@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:orichalcum_boots"
+  },
+  "result": {
+    "amount": 360,
+    "tag": "forge:molten_orichalcum",
+    "unit_size": 10
+  },
+  "temperature": 900,
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

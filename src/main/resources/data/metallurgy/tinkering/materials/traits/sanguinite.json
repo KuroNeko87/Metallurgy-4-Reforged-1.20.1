@@ -1,0 +1,16 @@
+{
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "metallurgy:life_steal"
+      }
+    ],
+    "tconstruct:handle": [
+      {
+        "level": 1,
+        "name": "metallurgy:life_steal"
+      }
+    ]
+  }
+}

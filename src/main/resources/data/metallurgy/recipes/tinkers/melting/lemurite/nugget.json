@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/lemurite"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_lemurite"
+  },
+  "temperature": 1000,
+  "time": 20,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/lemurite"
+    }
+  ]
+}

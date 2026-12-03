@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 3000,
+  "input": {
+    "tag": "forge:ingots/vyroxeres"
+  },
+  "result": {
+    "tag": "forge:dusts/vyroxeres"
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

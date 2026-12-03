@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 54000,
+  "input": {
+    "tag": "forge:storage_blocks/raw_prometheum"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:dusts/prometheum"
+    },
+    "count": 12
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

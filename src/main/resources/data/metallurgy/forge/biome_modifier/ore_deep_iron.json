@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#metallurgy:has_ore/deep_iron",
+  "features": "metallurgy:ore_deep_iron",
+  "step": "underground_ores"
+}

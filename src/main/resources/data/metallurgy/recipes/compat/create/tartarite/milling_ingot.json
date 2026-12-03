@@ -1,0 +1,20 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/tartarite"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "metallurgy:tartarite_dust"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

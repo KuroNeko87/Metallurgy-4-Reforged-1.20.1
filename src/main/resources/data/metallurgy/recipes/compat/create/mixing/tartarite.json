@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/adamantine"
+    },
+    {
+      "tag": "forge:ingots/atlarus"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "item": "metallurgy:tartarite_ingot"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

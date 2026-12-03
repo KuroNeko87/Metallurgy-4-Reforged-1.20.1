@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 3000,
+  "input": {
+    "tag": "forge:ingots/shadow_iron"
+  },
+  "result": {
+    "tag": "forge:dusts/shadow_iron"
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

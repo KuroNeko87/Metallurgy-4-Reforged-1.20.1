@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/midasium"
+  },
+  "result": {
+    "item": "metallurgy:midasium_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

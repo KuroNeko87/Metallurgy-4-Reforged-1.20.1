@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/silver"
+  },
+  "result": {
+    "item": "metallurgy:silver_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

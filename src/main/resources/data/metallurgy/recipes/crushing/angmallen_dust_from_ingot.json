@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/angmallen"
+  },
+  "result": {
+    "item": "metallurgy:angmallen_dust"
+  },
+  "experience": 0.0
+}

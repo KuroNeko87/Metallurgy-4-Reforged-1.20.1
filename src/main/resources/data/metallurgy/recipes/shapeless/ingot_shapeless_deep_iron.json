@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/deep_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:deep_iron_ingot",
+    "count": 9
+  }
+}

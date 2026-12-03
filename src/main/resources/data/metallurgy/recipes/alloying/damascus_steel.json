@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/iron"
+        },
+        {
+          "tag": "forge:dusts/iron"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/bronze"
+        },
+        {
+          "tag": "forge:dusts/bronze"
+        }
+      ],
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "metallurgy:damascus_steel_ingot",
+    "count": 3
+  },
+  "experience": 1.5
+}

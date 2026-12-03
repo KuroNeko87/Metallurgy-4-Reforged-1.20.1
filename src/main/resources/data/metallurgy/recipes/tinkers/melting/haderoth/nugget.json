@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/haderoth"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_haderoth"
+  },
+  "temperature": 1100,
+  "time": 20,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/haderoth"
+    }
+  ]
+}

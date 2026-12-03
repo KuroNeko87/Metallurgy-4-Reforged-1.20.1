@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:dusts/prometheum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_prometheum"
+  },
+  "temperature": 600,
+  "time": 45,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/prometheum"
+    }
+  ]
+}

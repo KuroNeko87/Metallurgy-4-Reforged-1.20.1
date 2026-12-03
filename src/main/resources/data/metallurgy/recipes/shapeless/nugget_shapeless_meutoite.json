@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/meutoite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:meutoite_nugget",
+    "count": 9
+  }
+}

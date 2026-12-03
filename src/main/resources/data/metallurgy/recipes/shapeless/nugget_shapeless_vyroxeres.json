@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/vyroxeres"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:vyroxeres_nugget",
+    "count": 9
+  }
+}

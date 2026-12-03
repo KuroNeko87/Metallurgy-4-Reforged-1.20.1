@@ -1,0 +1,12 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:writable"
+    },
+    {
+      "level": 1,
+      "name": "metallurgy:duplication"
+    }
+  ]
+}

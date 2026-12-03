@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/copper"
+        },
+        {
+          "tag": "forge:dusts/copper"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/zinc"
+        },
+        {
+          "tag": "forge:dusts/zinc"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:brass_ingot",
+    "count": 4
+  },
+  "experience": 1.75
+}

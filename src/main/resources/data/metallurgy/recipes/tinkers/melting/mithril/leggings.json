@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:mithril_leggings"
+  },
+  "result": {
+    "amount": 630,
+    "tag": "forge:molten_mithril",
+    "unit_size": 10
+  },
+  "temperature": 1000,
+  "time": 145,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

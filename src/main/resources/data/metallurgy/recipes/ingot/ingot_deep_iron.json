@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:nuggets/deep_iron"
+    }
+  },
+  "result": {
+    "item": "metallurgy:deep_iron_ingot"
+  }
+}

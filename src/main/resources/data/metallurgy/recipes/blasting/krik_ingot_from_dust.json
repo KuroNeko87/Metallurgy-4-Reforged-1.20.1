@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/krik"
+  },
+  "result": "metallurgy:krik_ingot",
+  "experience": 0.6,
+  "cookingtime": 100
+}

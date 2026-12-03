@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:astral_silver_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_scythe",
+      "required": false
+    }
+  ]
+}

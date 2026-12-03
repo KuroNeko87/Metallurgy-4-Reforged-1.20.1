@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:ores/rubracium"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "metallurgy:rubracium_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "metallurgy:rubracium_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

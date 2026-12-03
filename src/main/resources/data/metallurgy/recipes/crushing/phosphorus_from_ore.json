@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/phosphorite"
+  },
+  "result": {
+    "item": "metallurgy:phosphorus",
+    "count": 4
+  },
+  "experience": 0.75
+}

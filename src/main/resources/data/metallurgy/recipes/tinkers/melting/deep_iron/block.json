@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/deep_iron"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_deep_iron"
+  },
+  "temperature": 600,
+  "time": 179,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:storage_blocks/deep_iron"
+    }
+  ]
+}

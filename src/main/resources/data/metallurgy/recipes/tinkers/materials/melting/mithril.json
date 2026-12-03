@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:mithril",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_mithril"
+  },
+  "temperature": 1000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

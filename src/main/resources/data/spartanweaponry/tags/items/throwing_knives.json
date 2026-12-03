@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_throwing_knife",
+      "required": false
+    }
+  ]
+}

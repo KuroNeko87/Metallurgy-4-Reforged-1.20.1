@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/manganese"
+    },
+    {
+      "tag": "forge:dusts/manganese"
+    },
+    {
+      "tag": "forge:dusts/manganese"
+    },
+    {
+      "tag": "forge:dusts/iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:steel_dust",
+    "count": 2
+  }
+}

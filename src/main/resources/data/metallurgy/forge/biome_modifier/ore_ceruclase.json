@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "metallurgy:ore_ceruclase",
+  "step": "underground_ores"
+}

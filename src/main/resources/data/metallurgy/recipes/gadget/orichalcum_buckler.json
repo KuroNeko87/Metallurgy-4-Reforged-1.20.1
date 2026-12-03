@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "OEO",
+    "OWO",
+    "O  "
+  ],
+  "key": {
+    "O": {
+      "tag": "forge:ingots/orichalcum"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "item": "metallurgy:orichalcum_buckler"
+  }
+}

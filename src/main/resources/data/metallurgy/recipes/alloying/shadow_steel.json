@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/shadow_iron"
+        },
+        {
+          "tag": "forge:dusts/shadow_iron"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/lemurite"
+        },
+        {
+          "tag": "forge:dusts/lemurite"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:shadow_steel_ingot",
+    "count": 3
+  },
+  "experience": 1.5
+}

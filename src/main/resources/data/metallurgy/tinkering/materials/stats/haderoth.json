@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 80,
+      "melee_attack": 4.0,
+      "mining_speed": 12.0,
+      "mining_tier": "metallurgy:haderoth"
+    },
+    "tconstruct:handle": {
+      "durability": -0.1,
+      "melee_damage": 0.1,
+      "melee_speed": 0.0,
+      "mining_speed": 0.1
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": 0.1,
+      "draw_speed": -0.1,
+      "durability": 80,
+      "velocity": 0.1
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.1,
+      "melee_damage": 4.0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:phosphorite_deepslate_ore",
+    "metallurgy:phosphorite_ore"
+  ]
+}

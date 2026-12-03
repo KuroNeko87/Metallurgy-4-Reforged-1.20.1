@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/mithril"
+        },
+        {
+          "tag": "forge:dusts/mithril"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/rubracium"
+        },
+        {
+          "tag": "forge:dusts/rubracium"
+        }
+      ],
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "metallurgy:haderoth_ingot",
+    "count": 3
+  },
+  "experience": 1.5
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:eximite_ore",
+    "metallurgy:meutoite_ore"
+  ]
+}

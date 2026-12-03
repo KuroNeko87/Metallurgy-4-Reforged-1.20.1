@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/lutetium"
+  },
+  "count": 4,
+  "effect": "minecraft:levitation",
+  "duration": 24000,
+  "amplifier": 0
+}

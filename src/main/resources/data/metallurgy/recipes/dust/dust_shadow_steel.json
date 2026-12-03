@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/lemurite"
+    },
+    {
+      "tag": "forge:dusts/shadow_iron"
+    },
+    {
+      "tag": "forge:dusts/shadow_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:shadow_steel_dust",
+    "count": 3
+  }
+}

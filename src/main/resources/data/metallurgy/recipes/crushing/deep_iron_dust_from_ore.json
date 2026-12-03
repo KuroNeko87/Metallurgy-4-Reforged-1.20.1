@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/deep_iron"
+  },
+  "result": {
+    "item": "metallurgy:deep_iron_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

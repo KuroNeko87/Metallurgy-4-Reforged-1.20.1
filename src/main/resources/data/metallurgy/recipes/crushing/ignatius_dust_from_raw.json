@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/ignatius"
+  },
+  "result": {
+    "item": "metallurgy:ignatius_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

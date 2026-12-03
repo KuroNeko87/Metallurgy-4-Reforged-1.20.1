@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_battleaxe",
+      "required": false
+    }
+  ]
+}

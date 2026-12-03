@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/etherium"
+  },
+  "result": {
+    "item": "metallurgy:etherium_dust"
+  },
+  "experience": 0.0
+}

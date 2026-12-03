@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/deep_iron"
+  },
+  "count": 4,
+  "effect": "minecraft:water_breathing",
+  "duration": 24000,
+  "amplifier": 0
+}

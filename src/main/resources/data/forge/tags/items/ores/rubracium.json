@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:rubracium_deepslate_ore",
+    "metallurgy:rubracium_ore"
+  ]
+}

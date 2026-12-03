@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/sanguinite"
+  },
+  "result": {
+    "item": "metallurgy:sanguinite_dust"
+  },
+  "experience": 0.0
+}

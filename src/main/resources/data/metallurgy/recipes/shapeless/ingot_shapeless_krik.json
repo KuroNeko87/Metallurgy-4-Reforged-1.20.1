@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/krik"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:krik_ingot",
+    "count": 9
+  }
+}

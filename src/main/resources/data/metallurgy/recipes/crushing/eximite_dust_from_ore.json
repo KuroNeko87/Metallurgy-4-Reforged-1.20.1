@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/eximite"
+  },
+  "result": {
+    "item": "metallurgy:eximite_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

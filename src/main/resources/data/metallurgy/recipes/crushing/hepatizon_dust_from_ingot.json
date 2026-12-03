@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/hepatizon"
+  },
+  "result": {
+    "item": "metallurgy:hepatizon_dust"
+  },
+  "experience": 0.0
+}

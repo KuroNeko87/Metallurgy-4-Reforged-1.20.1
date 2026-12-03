@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/sanguinite"
+        },
+        {
+          "tag": "forge:dusts/sanguinite"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/alduorite"
+        },
+        {
+          "tag": "forge:dusts/alduorite"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:etherium_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

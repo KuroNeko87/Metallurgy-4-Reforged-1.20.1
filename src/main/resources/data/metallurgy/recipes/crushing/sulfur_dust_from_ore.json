@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/sulfur"
+  },
+  "result": {
+    "item": "metallurgy:sulfur_dust",
+    "count": 4
+  },
+  "experience": 0.75
+}

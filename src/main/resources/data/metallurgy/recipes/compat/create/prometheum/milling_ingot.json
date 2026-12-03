@@ -1,0 +1,20 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/prometheum"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "metallurgy:prometheum_dust"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

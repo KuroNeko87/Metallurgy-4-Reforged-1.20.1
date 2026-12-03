@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_rapier",
+      "required": false
+    }
+  ]
+}

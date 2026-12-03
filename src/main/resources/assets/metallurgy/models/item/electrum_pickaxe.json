@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "metallurgy:item/tools/electrum_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "metallurgy:active": 1
+      },
+      "model": "metallurgy:item/electrum_pickaxe_active"
+    }
+  ]
+}

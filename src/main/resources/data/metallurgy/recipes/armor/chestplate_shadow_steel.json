@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "I I",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/shadow_steel"
+    }
+  },
+  "result": {
+    "item": "metallurgy:shadow_steel_chestplate"
+  }
+}

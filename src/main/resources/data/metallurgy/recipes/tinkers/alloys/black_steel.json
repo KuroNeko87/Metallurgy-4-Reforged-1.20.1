@@ -1,0 +1,24 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 270,
+      "tag": "forge:molten_deep_iron"
+    },
+    {
+      "amount": 90,
+      "tag": "forge:molten_infuscolium"
+    }
+  ],
+  "result": {
+    "amount": 360,
+    "tag": "forge:molten_black_steel"
+  },
+  "temperature": 800,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

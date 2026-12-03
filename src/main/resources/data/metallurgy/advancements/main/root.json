@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "metallurgy:adamantine_ingot"
+    },
+    "title": "Metallurgy 4: Reforged",
+    "description": "Bringing \"Mine\", back into Minecraft!",
+    "background": "metallurgy:textures/block/deep_iron_block.png",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "forge:cobblestone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+Metallurgy 4: Reforged - unofficial Minecraft 1.20.1 port
+Copyright (C) the Metallurgy 4: Reforged authors (Davoleo, ItHurtsLikeHell, PierKnight100) and contributors.
+Licensed under the GNU General Public License v3.0 only (META-INF/LICENSE).
+Original project: https://github.com/Davoleo/Metallurgy-4-Reforged
+
+This jar contains textures derived from third-party projects. Each was recoloured
+(modified) for Metallurgy's metals; the originals belong to their authors:
+
+- Raw ore and raw ore block textures: derived from Dynamic Raw Ores by SmileycorpMC,
+  GNU Lesser General Public License v2.1 (META-INF/licenses/DynamicRawOres-LGPL-2.1.txt).
+- Spartan Weaponry weapon textures: recoloured from Spartan Weaponry by ObliviousSpartan,
+  Apache License 2.0 (META-INF/licenses/SpartanWeaponry-Apache-2.0.txt).
+- Tinkers' Construct tool part textures: recoloured from Tinkers' Construct by SlimeKnights,
+  MIT License (META-INF/licenses/TinkersConstruct-MIT.txt).

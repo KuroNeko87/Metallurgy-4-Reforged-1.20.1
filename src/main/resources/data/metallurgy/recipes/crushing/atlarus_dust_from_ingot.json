@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/atlarus"
+  },
+  "result": {
+    "item": "metallurgy:atlarus_dust"
+  },
+  "experience": 0.0
+}

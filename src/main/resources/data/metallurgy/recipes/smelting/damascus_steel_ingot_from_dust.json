@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/damascus_steel"
+  },
+  "result": "metallurgy:damascus_steel_ingot",
+  "experience": 0.6,
+  "cookingtime": 200
+}

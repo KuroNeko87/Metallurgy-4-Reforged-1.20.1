@@ -1,0 +1,20 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/damascus_steel"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "metallurgy:damascus_steel_dust"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "metallurgy:item/tools/shadow_steel_pickaxe"
+  }
+}

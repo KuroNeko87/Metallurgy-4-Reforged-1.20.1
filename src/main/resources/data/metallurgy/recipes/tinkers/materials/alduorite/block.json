@@ -1,0 +1,23 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "forge:storage_blocks/alduorite"
+  },
+  "leftover": {
+    "count": 1,
+    "tag": "forge:ingots/alduorite"
+  },
+  "material": "metallurgy:alduorite",
+  "needed": 1,
+  "value": 9,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:storage_blocks/alduorite"
+    }
+  ]
+}

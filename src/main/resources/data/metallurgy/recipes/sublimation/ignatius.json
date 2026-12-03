@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/ignatius"
+  },
+  "count": 4,
+  "effect": "minecraft:fire_resistance",
+  "duration": 18000,
+  "amplifier": 0
+}

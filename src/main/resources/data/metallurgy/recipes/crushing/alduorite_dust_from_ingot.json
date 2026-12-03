@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/alduorite"
+  },
+  "result": {
+    "item": "metallurgy:alduorite_dust"
+  },
+  "experience": 0.0
+}

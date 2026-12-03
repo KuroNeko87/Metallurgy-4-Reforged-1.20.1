@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/potash"
+  },
+  "result": {
+    "item": "metallurgy:potash",
+    "count": 4
+  },
+  "experience": 0.75
+}

@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_longsword",
+      "required": false
+    }
+  ]
+}

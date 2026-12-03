@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:prometheum_deepslate_ore",
+    "metallurgy:prometheum_ore"
+  ]
+}

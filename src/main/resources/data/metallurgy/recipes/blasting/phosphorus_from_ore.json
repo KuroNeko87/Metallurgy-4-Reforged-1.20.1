@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/phosphorite"
+  },
+  "result": "metallurgy:phosphorus",
+  "experience": 0.5,
+  "cookingtime": 100
+}

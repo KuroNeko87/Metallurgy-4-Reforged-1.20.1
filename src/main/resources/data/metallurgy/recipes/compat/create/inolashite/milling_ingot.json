@@ -1,0 +1,20 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/inolashite"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "metallurgy:inolashite_dust"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

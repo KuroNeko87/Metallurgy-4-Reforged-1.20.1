@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_meutoite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_meutoite",
+      "required": false
+    }
+  ]
+}

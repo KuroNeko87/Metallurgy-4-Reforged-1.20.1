@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/damascus_steel"
+  },
+  "result": {
+    "item": "metallurgy:damascus_steel_dust"
+  },
+  "experience": 0.0
+}

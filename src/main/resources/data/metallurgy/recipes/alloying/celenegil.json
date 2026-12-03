@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/orichalcum"
+        },
+        {
+          "tag": "forge:dusts/orichalcum"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/platinum"
+        },
+        {
+          "tag": "forge:dusts/platinum"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:celenegil_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

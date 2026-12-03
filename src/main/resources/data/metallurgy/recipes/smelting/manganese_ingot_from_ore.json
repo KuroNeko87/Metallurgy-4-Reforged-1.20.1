@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/manganese"
+  },
+  "result": "metallurgy:manganese_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

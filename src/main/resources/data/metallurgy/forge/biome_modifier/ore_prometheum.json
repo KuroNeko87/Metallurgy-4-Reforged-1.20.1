@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": "metallurgy:ore_prometheum",
+  "step": "underground_ores"
+}

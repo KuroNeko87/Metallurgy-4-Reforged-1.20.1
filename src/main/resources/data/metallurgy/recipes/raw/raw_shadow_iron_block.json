@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:raw_materials/shadow_iron"
+    }
+  },
+  "result": {
+    "item": "metallurgy:raw_shadow_iron_block"
+  }
+}

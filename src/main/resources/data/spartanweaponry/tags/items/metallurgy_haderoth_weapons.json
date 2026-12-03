@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:haderoth_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_scythe",
+      "required": false
+    }
+  ]
+}

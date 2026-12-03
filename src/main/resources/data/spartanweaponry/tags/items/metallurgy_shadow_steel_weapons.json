@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:shadow_steel_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_scythe",
+      "required": false
+    }
+  ]
+}

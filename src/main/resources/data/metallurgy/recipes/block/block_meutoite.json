@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/meutoite"
+    }
+  },
+  "result": {
+    "item": "metallurgy:meutoite_block"
+  }
+}

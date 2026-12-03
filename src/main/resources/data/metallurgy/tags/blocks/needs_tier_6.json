@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:adamantine_deepslate_ore",
+    "metallurgy:adamantine_ore",
+    "metallurgy:alduorite_ore",
+    "metallurgy:atlarus_deepslate_ore",
+    "metallurgy:atlarus_ore",
+    "metallurgy:lutetium_ore"
+  ]
+}

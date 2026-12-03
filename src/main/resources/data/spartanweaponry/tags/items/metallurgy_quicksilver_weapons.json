@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:quicksilver_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_scythe",
+      "required": false
+    }
+  ]
+}

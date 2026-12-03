@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:dusts/shadow_iron"
+  },
+  "result": "metallurgy:shadow_iron_ingot",
+  "experience": 0.6,
+  "cookingtime": 100
+}

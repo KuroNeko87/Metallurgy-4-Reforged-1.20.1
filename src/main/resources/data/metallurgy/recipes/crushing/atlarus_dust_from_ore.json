@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/atlarus"
+  },
+  "result": {
+    "item": "metallurgy:atlarus_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

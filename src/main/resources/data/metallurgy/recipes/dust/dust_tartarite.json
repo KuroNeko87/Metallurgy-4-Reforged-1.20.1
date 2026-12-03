@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/atlarus"
+    },
+    {
+      "tag": "forge:dusts/adamantine"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:tartarite_dust"
+  }
+}

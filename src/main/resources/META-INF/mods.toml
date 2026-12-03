@@ -1,0 +1,49 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="${mod_issue_tracker}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="${mod_display_url}"
+logoFile="assets/metallurgy/textures/logo.png"
+authors="${mod_authors}"
+credits="Raw ore textures from Dynamic Raw Ores by SmileycorpMC (LGPL-2.1); Spartan Weaponry weapon textures recoloured from Spartan Weaponry by ObliviousSpartan (Apache-2.0); Tinkers' Construct part textures recoloured from Tinkers' Construct by SlimeKnights (MIT)"
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    mandatory=false
+    versionRange="[15.20,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="spartanweaponry"
+    mandatory=false
+    versionRange="[3.2,4)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="tconstruct"
+    mandatory=false
+    versionRange="[3.11,4)"
+    ordering="NONE"
+    side="BOTH"

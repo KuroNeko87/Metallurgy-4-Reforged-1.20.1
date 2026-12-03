@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/desichalkos"
+  },
+  "result": {
+    "item": "metallurgy:desichalkos_dust"
+  },
+  "experience": 0.0
+}

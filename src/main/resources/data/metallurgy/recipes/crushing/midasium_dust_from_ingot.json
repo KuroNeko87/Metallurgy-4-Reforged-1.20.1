@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/midasium"
+  },
+  "result": {
+    "item": "metallurgy:midasium_dust"
+  },
+  "experience": 0.0
+}

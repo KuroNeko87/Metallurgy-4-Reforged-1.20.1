@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "item": "metallurgy:potash"
+  },
+  "result": {
+    "item": "metallurgy:potash_fertilizer"
+  },
+  "experience": 1.0
+}

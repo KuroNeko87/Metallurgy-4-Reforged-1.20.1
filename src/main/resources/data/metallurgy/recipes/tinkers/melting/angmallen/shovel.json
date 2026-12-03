@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:angmallen_shovel"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_angmallen",
+    "unit_size": 10
+  },
+  "temperature": 700,
+  "time": 55,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

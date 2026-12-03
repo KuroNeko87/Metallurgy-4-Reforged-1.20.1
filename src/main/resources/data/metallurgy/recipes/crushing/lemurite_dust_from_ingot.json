@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/lemurite"
+  },
+  "result": {
+    "item": "metallurgy:lemurite_dust"
+  },
+  "experience": 0.0
+}

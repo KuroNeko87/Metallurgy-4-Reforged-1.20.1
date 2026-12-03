@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_desichalkos",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_desichalkos",
+      "required": false
+    }
+  ]
+}

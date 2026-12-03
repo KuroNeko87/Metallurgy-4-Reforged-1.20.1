@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/manganese"
+  },
+  "result": {
+    "item": "metallurgy:manganese_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

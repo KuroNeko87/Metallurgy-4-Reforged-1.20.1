@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:haderoth_sword"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_haderoth",
+    "unit_size": 10
+  },
+  "temperature": 1100,
+  "time": 70,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/midasium"
+    },
+    {
+      "tag": "forge:dusts/amordrine"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:gold_dust",
+    "count": 2
+  }
+}

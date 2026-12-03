@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_saber",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:alduorite_ore",
+    "metallurgy:ceruclase_ore",
+    "metallurgy:ignatius_ore",
+    "metallurgy:kalendrite_ore",
+    "metallurgy:lemurite_ore",
+    "metallurgy:lutetium_ore",
+    "metallurgy:midasium_ore",
+    "metallurgy:sanguinite_ore",
+    "metallurgy:shadow_iron_ore",
+    "metallurgy:vulcanite_ore",
+    "metallurgy:vyroxeres_ore"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "metallurgy:item/extended_handheld",
+  "textures": {
+    "layer0": "metallurgy:item/tools/tartarite_shovel"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "metallurgy:active": 1
+      },
+      "model": "metallurgy:item/tartarite_shovel_active"
+    }
+  ]
+}

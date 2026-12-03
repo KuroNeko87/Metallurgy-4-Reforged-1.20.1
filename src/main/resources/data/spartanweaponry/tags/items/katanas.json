@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_katana",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/meutoite"
+    },
+    {
+      "tag": "forge:dusts/eximite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:desichalkos_dust",
+    "count": 2
+  }
+}

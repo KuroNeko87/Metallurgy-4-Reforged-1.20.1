@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/astral_silver"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:astral_silver_ingot",
+    "count": 9
+  }
+}

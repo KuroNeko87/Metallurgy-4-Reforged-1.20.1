@@ -1,0 +1,30 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/deep_iron"
+    },
+    {
+      "tag": "forge:ingots/deep_iron"
+    },
+    {
+      "tag": "forge:ingots/deep_iron"
+    },
+    {
+      "tag": "forge:ingots/infuscolium"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "metallurgy:black_steel_ingot"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

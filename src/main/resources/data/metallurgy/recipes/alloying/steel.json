@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/iron"
+        },
+        {
+          "tag": "forge:dusts/iron"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/manganese"
+        },
+        {
+          "tag": "forge:dusts/manganese"
+        }
+      ],
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "metallurgy:steel_ingot",
+    "count": 2
+  },
+  "experience": 1.5
+}

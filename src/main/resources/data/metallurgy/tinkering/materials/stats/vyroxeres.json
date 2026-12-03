@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 487,
+      "melee_attack": 6.2,
+      "mining_speed": 11.0,
+      "mining_tier": "metallurgy:vyroxeres"
+    },
+    "tconstruct:handle": {
+      "durability": -0.0,
+      "melee_damage": 0.15,
+      "melee_speed": 0.0,
+      "mining_speed": 0.08
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": 0.07,
+      "draw_speed": -0.15,
+      "durability": 487,
+      "velocity": 0.15
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.0,
+      "melee_damage": 6.2
+    }
+  }
+}

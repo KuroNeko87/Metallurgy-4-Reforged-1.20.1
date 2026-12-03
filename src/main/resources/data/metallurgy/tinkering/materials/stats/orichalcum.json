@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 1350,
+      "melee_attack": 6.2,
+      "mining_speed": 7.7,
+      "mining_tier": "metallurgy:orichalcum"
+    },
+    "tconstruct:handle": {
+      "durability": 0.21,
+      "melee_damage": 0.15,
+      "melee_speed": 0.0,
+      "mining_speed": 0.01
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": -0.01,
+      "draw_speed": -0.15,
+      "durability": 1350,
+      "velocity": 0.15
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": 0.21,
+      "melee_damage": 6.2
+    }
+  }
+}

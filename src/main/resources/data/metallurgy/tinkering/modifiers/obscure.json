@@ -1,0 +1,19 @@
+{
+  "level_display": "tconstruct:default",
+  "tooltip_display": "always",
+  "modules": [
+    {
+      "type": "tconstruct:mob_effect",
+      "chance": {
+        "flat": 1.0
+      },
+      "effect": "minecraft:blindness",
+      "level": {
+        "flat": 3.0
+      },
+      "time": {
+        "flat": 30.0
+      }
+    }
+  ]
+}

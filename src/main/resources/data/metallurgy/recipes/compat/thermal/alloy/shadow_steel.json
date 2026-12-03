@@ -1,0 +1,40 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/shadow_iron"
+        },
+        {
+          "tag": "forge:dusts/shadow_iron"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/lemurite"
+        },
+        {
+          "tag": "forge:dusts/lemurite"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": [
+    {
+      "item": "metallurgy:shadow_steel_ingot",
+      "count": 3
+    }
+  ],
+  "energy": 12000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ]
+}

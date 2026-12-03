@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:deep_iron_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_scythe",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/deep_iron"
+        },
+        {
+          "tag": "forge:dusts/deep_iron"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/infuscolium"
+        },
+        {
+          "tag": "forge:dusts/infuscolium"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:black_steel_ingot",
+    "count": 4
+  },
+  "experience": 1.75
+}

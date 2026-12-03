@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:ceruclase",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_ceruclase"
+  },
+  "temperature": 900,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

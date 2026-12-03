@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/silver"
+  },
+  "result": "metallurgy:silver_ingot",
+  "experience": 1.0,
+  "cookingtime": 100
+}

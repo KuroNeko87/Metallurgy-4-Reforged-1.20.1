@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/steel"
+  },
+  "result": {
+    "item": "metallurgy:steel_dust"
+  },
+  "experience": 0.0
+}

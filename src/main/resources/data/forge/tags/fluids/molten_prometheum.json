@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_prometheum",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_prometheum",
+      "required": false
+    }
+  ]
+}

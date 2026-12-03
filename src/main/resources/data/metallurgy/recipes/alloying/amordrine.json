@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/kalendrite"
+        },
+        {
+          "tag": "forge:dusts/kalendrite"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/platinum"
+        },
+        {
+          "tag": "forge:dusts/platinum"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:amordrine_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

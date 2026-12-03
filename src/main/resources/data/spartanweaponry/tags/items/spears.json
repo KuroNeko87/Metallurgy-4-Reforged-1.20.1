@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_spear",
+      "required": false
+    }
+  ]
+}

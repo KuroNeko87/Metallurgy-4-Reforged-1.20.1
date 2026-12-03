@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:dusts/amordrine"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_amordrine"
+  },
+  "temperature": 900,
+  "time": 45,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/amordrine"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:mithril_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_scythe",
+      "required": false
+    }
+  ]
+}

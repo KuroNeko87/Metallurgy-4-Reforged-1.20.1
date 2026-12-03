@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_celenegil",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_celenegil",
+      "required": false
+    }
+  ]
+}

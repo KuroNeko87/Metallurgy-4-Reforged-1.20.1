@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_glaive",
+      "required": false
+    }
+  ]
+}

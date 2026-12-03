@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:prometheum_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_scythe",
+      "required": false
+    }
+  ]
+}

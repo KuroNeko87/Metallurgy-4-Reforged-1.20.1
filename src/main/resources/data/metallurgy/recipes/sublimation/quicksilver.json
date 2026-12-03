@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/quicksilver"
+  },
+  "count": 4,
+  "effect": "minecraft:speed",
+  "duration": 24000,
+  "amplifier": 1
+}

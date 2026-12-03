@@ -1,0 +1,26 @@
+{
+  "level_display": "tconstruct:default",
+  "tooltip_display": "always",
+  "modules": [
+    {
+      "type": "tconstruct:conditional_mining_speed",
+      "formula": [
+        "$speed",
+        "$bonus",
+        "*"
+      ],
+      "percent": false,
+      "require_effective": true,
+      "variables": {
+        "bonus": {
+          "type": "tconstruct:entity",
+          "entity_type": "tconstruct:conditional",
+          "condition_type": "mantle:eyes_in_water",
+          "if_true": 3.0,
+          "if_false": 1.0,
+          "fallback": 1.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/mithril"
+    },
+    {
+      "tag": "forge:ingots/rubracium"
+    },
+    {
+      "tag": "forge:ingots/rubracium"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "item": "metallurgy:haderoth_ingot"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

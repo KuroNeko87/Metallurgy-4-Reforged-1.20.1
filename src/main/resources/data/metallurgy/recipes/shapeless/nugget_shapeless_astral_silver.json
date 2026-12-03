@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/astral_silver"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:astral_silver_nugget",
+    "count": 9
+  }
+}

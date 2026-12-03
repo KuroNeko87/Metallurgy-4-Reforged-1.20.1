@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/potash"
+  },
+  "result": "metallurgy:potash",
+  "experience": 0.5,
+  "cookingtime": 200
+}

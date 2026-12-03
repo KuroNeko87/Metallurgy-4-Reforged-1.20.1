@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/lutetium"
+  },
+  "result": {
+    "item": "metallurgy:lutetium_dust"
+  },
+  "experience": 0.0
+}

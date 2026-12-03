@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "spartanweaponry"
+    }
+  ],
+  "category": "misc",
+  "ingredient": {
+    "tag": "spartanweaponry:metallurgy_atlarus_weapons"
+  },
+  "result": "metallurgy:atlarus_nugget",
+  "experience": 0.1,
+  "cookingtime": 200
+}

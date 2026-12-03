@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_hot/overworld",
+  "features": "metallurgy:ore_platinum_warm",
+  "step": "underground_ores"
+}

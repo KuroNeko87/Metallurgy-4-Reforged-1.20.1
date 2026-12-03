@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/sanguinite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:sanguinite_nugget",
+    "count": 9
+  }
+}

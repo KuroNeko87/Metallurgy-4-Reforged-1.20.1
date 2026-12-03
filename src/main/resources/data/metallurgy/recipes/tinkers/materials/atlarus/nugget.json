@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "forge:nuggets/atlarus"
+  },
+  "material": "metallurgy:atlarus",
+  "needed": 9,
+  "value": 1,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/atlarus"
+    }
+  ]
+}

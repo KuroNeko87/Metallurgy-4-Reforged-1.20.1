@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "tag": "forge:ingots/lemurite"
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "base_ingredient": {
+      "tag": "forge:ingots/shadow_iron"
+    },
+    "count": 2
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/shadow_steel"
+      },
+      "count": 3
+    }
+  ],
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

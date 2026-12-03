@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/lutetium"
+        },
+        {
+          "tag": "forge:dusts/lutetium"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/osmium"
+        },
+        {
+          "tag": "forge:dusts/osmium"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:krik_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

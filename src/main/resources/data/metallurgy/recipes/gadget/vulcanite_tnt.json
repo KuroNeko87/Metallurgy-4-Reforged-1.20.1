@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SGS",
+    "GVG",
+    "SGS"
+  ],
+  "key": {
+    "V": {
+      "tag": "forge:dusts/vulcanite"
+    },
+    "G": {
+      "tag": "forge:gunpowder"
+    },
+    "S": {
+      "tag": "minecraft:sand"
+    }
+  },
+  "result": {
+    "item": "metallurgy:vulcanite_tnt"
+  }
+}

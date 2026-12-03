@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_boomerang",
+      "required": false
+    }
+  ]
+}

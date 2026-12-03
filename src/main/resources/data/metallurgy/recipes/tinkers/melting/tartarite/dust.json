@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:dusts/tartarite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_tartarite"
+  },
+  "temperature": 1200,
+  "time": 45,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/tartarite"
+    }
+  ]
+}

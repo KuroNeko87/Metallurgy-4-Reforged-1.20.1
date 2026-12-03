@@ -1,0 +1,40 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/iron"
+        },
+        {
+          "tag": "forge:dusts/iron"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/bronze"
+        },
+        {
+          "tag": "forge:dusts/bronze"
+        }
+      ],
+      "count": 2
+    }
+  ],
+  "result": [
+    {
+      "item": "metallurgy:damascus_steel_ingot",
+      "count": 3
+    }
+  ],
+  "energy": 12000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ]
+}

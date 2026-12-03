@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_black_steel",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_black_steel",
+      "required": false
+    }
+  ]
+}

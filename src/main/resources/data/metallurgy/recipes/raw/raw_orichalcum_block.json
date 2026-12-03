@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:raw_materials/orichalcum"
+    }
+  },
+  "result": {
+    "item": "metallurgy:raw_orichalcum_block"
+  }
+}

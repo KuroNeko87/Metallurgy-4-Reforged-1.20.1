@@ -1,0 +1,22 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "tag": "forge:ingots/eximite"
+  },
+  "input1": {
+    "tag": "forge:ingots/meutoite"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:ingots/desichalkos"
+    },
+    "count": 2
+  },
+  "time": 200,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

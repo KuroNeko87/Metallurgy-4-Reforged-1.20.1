@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:inolashite_hoe"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_inolashite",
+    "unit_size": 10
+  },
+  "temperature": 1100,
+  "time": 70,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

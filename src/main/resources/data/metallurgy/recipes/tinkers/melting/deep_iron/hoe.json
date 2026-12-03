@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:deep_iron_hoe"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_deep_iron",
+    "unit_size": 10
+  },
+  "temperature": 600,
+  "time": 70,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

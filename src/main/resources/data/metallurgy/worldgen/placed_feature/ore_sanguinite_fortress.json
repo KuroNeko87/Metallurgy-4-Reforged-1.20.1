@@ -1,0 +1,32 @@
+{
+  "feature": "metallurgy:ore_sanguinite",
+  "placement": [
+    {
+      "type": "metallurgy:near_structure",
+      "structure": "minecraft:fortress",
+      "max_distance": 90
+    },
+    {
+      "type": "minecraft:count",
+      "count": 7
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 0
+        },
+        "max_inclusive": {
+          "absolute": 128
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

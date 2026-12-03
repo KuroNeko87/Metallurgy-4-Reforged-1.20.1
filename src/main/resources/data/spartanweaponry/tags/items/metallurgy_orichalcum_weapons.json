@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:orichalcum_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_scythe",
+      "required": false
+    }
+  ]
+}

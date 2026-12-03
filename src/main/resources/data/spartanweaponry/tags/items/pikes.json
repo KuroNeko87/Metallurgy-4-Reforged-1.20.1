@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_pike",
+      "required": false
+    }
+  ]
+}

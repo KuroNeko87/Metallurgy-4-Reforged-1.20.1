@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:infuscolium_deepslate_ore",
+    "metallurgy:infuscolium_ore"
+  ]
+}

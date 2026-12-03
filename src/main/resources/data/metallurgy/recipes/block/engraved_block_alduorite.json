@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ICI",
+    "CDC",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/alduorite"
+    },
+    "D": {
+      "item": "metallurgy:bimetal_structure_block"
+    },
+    "C": {
+      "item": "minecraft:chiseled_stone_bricks"
+    }
+  },
+  "result": {
+    "item": "metallurgy:alduorite_engraved_block",
+    "count": 32
+  }
+}

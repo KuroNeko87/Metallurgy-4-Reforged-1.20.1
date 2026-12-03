@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/haderoth"
+  },
+  "result": {
+    "item": "metallurgy:haderoth_dust"
+  },
+  "experience": 0.0
+}

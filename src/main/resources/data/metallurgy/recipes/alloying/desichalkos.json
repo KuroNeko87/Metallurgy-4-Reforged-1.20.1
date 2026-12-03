@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/eximite"
+        },
+        {
+          "tag": "forge:dusts/eximite"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/meutoite"
+        },
+        {
+          "tag": "forge:dusts/meutoite"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:desichalkos_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

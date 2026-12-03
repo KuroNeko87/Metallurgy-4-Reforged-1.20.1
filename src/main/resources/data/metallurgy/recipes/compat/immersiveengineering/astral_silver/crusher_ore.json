@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/astral_silver"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:dusts/astral_silver"
+    },
+    "count": 2
+  },
+  "secondaries": [],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

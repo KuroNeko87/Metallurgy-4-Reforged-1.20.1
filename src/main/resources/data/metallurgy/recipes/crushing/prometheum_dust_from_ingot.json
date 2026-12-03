@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/prometheum"
+  },
+  "result": {
+    "item": "metallurgy:prometheum_dust"
+  },
+  "experience": 0.0
+}

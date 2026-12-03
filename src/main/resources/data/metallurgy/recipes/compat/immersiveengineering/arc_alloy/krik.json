@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "tag": "forge:ingots/osmium"
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "tag": "forge:ingots/lutetium"
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/krik"
+      },
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

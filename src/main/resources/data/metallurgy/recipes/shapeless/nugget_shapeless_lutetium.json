@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/lutetium"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:lutetium_nugget",
+    "count": 9
+  }
+}

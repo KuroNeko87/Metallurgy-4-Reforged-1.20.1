@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:dusts/bitumen"
+    }
+  },
+  "result": {
+    "item": "metallurgy:road_block",
+    "count": 32
+  }
+}

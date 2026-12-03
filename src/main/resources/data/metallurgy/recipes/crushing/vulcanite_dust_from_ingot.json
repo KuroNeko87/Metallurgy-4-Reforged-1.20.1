@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/vulcanite"
+  },
+  "result": {
+    "item": "metallurgy:vulcanite_dust"
+  },
+  "experience": 0.0
+}

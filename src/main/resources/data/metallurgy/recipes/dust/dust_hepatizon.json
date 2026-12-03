@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/steel"
+    },
+    {
+      "tag": "forge:dusts/infuscolium"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:hepatizon_dust",
+    "count": 2
+  }
+}

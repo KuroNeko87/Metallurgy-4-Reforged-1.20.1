@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:angmallen_sword"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_angmallen",
+    "unit_size": 10
+  },
+  "temperature": 700,
+  "time": 70,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

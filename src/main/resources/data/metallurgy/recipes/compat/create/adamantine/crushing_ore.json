@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:ores/adamantine"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "metallurgy:adamantine_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "metallurgy:adamantine_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

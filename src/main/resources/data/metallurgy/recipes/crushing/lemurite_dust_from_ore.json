@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/lemurite"
+  },
+  "result": {
+    "item": "metallurgy:lemurite_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

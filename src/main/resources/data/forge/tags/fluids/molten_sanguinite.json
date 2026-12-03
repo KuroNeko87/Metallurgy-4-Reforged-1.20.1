@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_sanguinite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_sanguinite",
+      "required": false
+    }
+  ]
+}

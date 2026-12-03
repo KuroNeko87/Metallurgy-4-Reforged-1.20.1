@@ -1,0 +1,32 @@
+{
+  "type": "metallurgy:alloying",
+  "inputs": [
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/infuscolium"
+        },
+        {
+          "tag": "forge:dusts/infuscolium"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "tag": "forge:ingots/steel"
+        },
+        {
+          "tag": "forge:dusts/steel"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "metallurgy:hepatizon_ingot",
+    "count": 2
+  },
+  "experience": 1.25
+}

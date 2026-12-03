@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:infuscolium",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_infuscolium"
+  },
+  "temperature": 700,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

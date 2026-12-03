@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_scythe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_scythe",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:ignatius_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_scythe",
+      "required": false
+    }
+  ]
+}

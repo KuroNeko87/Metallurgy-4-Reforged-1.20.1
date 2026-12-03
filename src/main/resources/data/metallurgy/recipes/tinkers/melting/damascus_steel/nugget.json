@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/damascus_steel"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_damascus_steel"
+  },
+  "temperature": 800,
+  "time": 20,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/damascus_steel"
+    }
+  ]
+}

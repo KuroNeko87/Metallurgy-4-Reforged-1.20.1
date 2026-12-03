@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "metallurgy:item/tools/celenegil_sword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "metallurgy:active": 1
+      },
+      "model": "metallurgy:item/celenegil_sword_active"
+    }
+  ]
+}

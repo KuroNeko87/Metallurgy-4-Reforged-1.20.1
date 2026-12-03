@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/alduorite"
+  },
+  "result": {
+    "item": "metallurgy:alduorite_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

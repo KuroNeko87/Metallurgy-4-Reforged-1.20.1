@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/osmium"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:osmium_ingot",
+    "count": 9
+  }
+}

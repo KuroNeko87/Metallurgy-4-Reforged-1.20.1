@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:raw_materials/rubracium"
+    }
+  },
+  "result": {
+    "item": "metallurgy:raw_rubracium_block"
+  }
+}

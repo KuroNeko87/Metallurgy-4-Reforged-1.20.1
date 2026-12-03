@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/astral_silver"
+  },
+  "result": {
+    "item": "metallurgy:astral_silver_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

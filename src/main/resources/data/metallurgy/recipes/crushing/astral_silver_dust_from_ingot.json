@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/astral_silver"
+  },
+  "result": {
+    "item": "metallurgy:astral_silver_dust"
+  },
+  "experience": 0.0
+}

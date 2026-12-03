@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/meutoite"
+  },
+  "result": "metallurgy:meutoite_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:adamantine_chestplate"
+  },
+  "result": {
+    "amount": 720,
+    "tag": "forge:molten_adamantine",
+    "unit_size": 10
+  },
+  "temperature": 1100,
+  "time": 160,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

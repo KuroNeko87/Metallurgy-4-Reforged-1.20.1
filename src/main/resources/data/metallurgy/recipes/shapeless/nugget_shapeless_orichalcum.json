@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/orichalcum"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:orichalcum_nugget",
+    "count": 9
+  }
+}

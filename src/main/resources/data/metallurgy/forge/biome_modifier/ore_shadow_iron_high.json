@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "metallurgy:ore_shadow_iron_high",
+  "step": "underground_ores"
+}

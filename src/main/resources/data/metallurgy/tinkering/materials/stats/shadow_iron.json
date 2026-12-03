@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 118,
+      "melee_attack": 5.9,
+      "mining_speed": 6.4,
+      "mining_tier": "metallurgy:shadow_iron"
+    },
+    "tconstruct:handle": {
+      "durability": -0.1,
+      "melee_damage": 0.15,
+      "melee_speed": -0.07,
+      "mining_speed": -0.01
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": -0.04,
+      "draw_speed": -0.15,
+      "durability": 118,
+      "velocity": 0.15
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.1,
+      "melee_damage": 5.9
+    }
+  }
+}

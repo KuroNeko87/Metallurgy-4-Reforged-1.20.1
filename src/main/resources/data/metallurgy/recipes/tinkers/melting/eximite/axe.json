@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:eximite_axe"
+  },
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_eximite",
+    "unit_size": 10
+  },
+  "temperature": 900,
+  "time": 85,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

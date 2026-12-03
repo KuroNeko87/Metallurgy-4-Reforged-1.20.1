@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:atlarus_deepslate_ore",
+    "metallurgy:atlarus_ore"
+  ]
+}

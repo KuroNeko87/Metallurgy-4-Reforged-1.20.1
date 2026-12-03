@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:ores/vyroxeres"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "metallurgy:vyroxeres_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "metallurgy:vyroxeres_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

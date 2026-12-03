@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/platinum"
+  },
+  "result": {
+    "item": "metallurgy:platinum_dust"
+  },
+  "experience": 0.0
+}

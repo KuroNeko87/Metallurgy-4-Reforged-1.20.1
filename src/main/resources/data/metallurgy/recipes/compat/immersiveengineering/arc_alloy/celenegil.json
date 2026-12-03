@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "tag": "forge:ingots/platinum"
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "tag": "forge:ingots/orichalcum"
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "tag": "forge:ingots/celenegil"
+      },
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

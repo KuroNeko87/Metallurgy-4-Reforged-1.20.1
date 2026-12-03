@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_tomahawk",
+      "required": false
+    }
+  ]
+}

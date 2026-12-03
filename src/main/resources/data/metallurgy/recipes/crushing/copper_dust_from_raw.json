@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:raw_materials/copper"
+  },
+  "result": {
+    "item": "metallurgy:copper_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

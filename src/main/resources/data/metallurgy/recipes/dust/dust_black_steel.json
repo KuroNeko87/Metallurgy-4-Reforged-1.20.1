@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/infuscolium"
+    },
+    {
+      "tag": "forge:dusts/deep_iron"
+    },
+    {
+      "tag": "forge:dusts/deep_iron"
+    },
+    {
+      "tag": "forge:dusts/deep_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:black_steel_dust",
+    "count": 4
+  }
+}

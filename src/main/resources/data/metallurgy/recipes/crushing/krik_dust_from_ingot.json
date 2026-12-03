@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/krik"
+  },
+  "result": {
+    "item": "metallurgy:krik_dust"
+  },
+  "experience": 0.0
+}

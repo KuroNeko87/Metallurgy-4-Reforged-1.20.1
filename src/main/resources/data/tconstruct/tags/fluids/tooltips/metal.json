@@ -1,0 +1,157 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:molten_adamantine",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_alduorite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_amordrine",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_angmallen",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_astral_silver",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_atlarus",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_black_steel",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_carmot",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_celenegil",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_ceruclase",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_damascus_steel",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_deep_iron",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_desichalkos",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_etherium",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_eximite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_haderoth",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_ignatius",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_infuscolium",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_inolashite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_kalendrite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_krik",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_lemurite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_lutetium",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_manganese",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_meutoite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_midasium",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_mithril",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_orichalcum",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_oureclase",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_prometheum",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_quicksilver",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_rubracium",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_sanguinite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_shadow_iron",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_shadow_steel",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_tartarite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_vulcanite",
+      "required": false
+    },
+    {
+      "id": "#forge:molten_vyroxeres",
+      "required": false
+    }
+  ]
+}

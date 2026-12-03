@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:atlarus_axe"
+  },
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_atlarus",
+    "unit_size": 10
+  },
+  "temperature": 1100,
+  "time": 85,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

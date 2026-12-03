@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:hepatizon_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_scythe",
+      "required": false
+    }
+  ]
+}

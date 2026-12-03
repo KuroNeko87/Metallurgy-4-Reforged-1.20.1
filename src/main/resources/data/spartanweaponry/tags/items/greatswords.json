@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_greatsword",
+      "required": false
+    }
+  ]
+}

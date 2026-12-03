@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/celenegil"
+  },
+  "result": {
+    "item": "metallurgy:celenegil_dust"
+  },
+  "experience": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/kalendrite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:kalendrite_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/orichalcum"
+  },
+  "result": {
+    "item": "metallurgy:orichalcum_dust"
+  },
+  "experience": 0.0
+}

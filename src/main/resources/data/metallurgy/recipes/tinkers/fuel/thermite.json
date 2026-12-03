@@ -1,0 +1,16 @@
+{
+  "type": "tconstruct:melting_fuel",
+  "duration": 100,
+  "fluid": {
+    "amount": 50,
+    "tag": "forge:molten_thermite"
+  },
+  "rate": 40,
+  "temperature": 4000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

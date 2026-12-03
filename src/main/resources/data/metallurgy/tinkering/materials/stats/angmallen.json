@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 164,
+      "melee_attack": 2.7,
+      "mining_speed": 7.2,
+      "mining_tier": "metallurgy:angmallen"
+    },
+    "tconstruct:handle": {
+      "durability": -0.08,
+      "melee_damage": 0.07,
+      "melee_speed": 0.0,
+      "mining_speed": 0.0
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": -0.02,
+      "draw_speed": -0.07,
+      "durability": 164,
+      "velocity": 0.07
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.08,
+      "melee_damage": 2.7
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:krik_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_scythe",
+      "required": false
+    }
+  ]
+}

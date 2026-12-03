@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/deep_iron"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_deep_iron"
+  },
+  "temperature": 600,
+  "time": 60,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:ingots/deep_iron"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:ceruclase_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_scythe",
+      "required": false
+    }
+  ]
+}

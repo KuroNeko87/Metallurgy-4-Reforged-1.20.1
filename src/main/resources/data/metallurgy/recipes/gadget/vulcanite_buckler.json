@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "FV ",
+    "VWV",
+    "VF "
+  ],
+  "key": {
+    "V": {
+      "tag": "forge:ingots/vulcanite"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "F": {
+      "item": "metallurgy:flint_and_vulcanite"
+    }
+  },
+  "result": {
+    "item": "metallurgy:vulcanite_buckler"
+  }
+}

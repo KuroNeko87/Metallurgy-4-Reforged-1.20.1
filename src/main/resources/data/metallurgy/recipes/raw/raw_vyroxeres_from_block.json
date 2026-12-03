@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/raw_vyroxeres"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:raw_vyroxeres",
+    "count": 9
+  }
+}

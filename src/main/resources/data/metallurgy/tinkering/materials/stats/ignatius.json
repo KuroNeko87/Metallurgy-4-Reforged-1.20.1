@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 84,
+      "melee_attack": 2.4,
+      "mining_speed": 4.0,
+      "mining_tier": "metallurgy:ignatius"
+    },
+    "tconstruct:handle": {
+      "durability": -0.1,
+      "melee_damage": 0.06,
+      "melee_speed": -0.03,
+      "mining_speed": -0.06
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": -0.1,
+      "draw_speed": -0.06,
+      "durability": 84,
+      "velocity": 0.06
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": -0.1,
+      "melee_damage": 2.4
+    }
+  }
+}

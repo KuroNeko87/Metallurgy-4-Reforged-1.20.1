@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "metallurgy:sulfur_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:sulfur_dust",
+    "count": 9
+  }
+}

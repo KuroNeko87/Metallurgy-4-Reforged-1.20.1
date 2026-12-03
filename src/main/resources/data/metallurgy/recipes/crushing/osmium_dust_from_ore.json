@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/osmium"
+  },
+  "result": {
+    "item": "metallurgy:osmium_dust",
+    "count": 2
+  },
+  "experience": 0.75
+}

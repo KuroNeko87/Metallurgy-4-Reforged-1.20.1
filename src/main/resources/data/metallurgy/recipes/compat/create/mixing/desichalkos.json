@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/eximite"
+    },
+    {
+      "tag": "forge:ingots/meutoite"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "metallurgy:desichalkos_ingot"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:vulcanite_hoe"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_vulcanite",
+    "unit_size": 10
+  },
+  "temperature": 900,
+  "time": 70,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

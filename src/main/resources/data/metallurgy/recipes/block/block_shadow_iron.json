@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/shadow_iron"
+    }
+  },
+  "result": {
+    "item": "metallurgy:shadow_iron_block"
+  }
+}

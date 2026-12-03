@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_heavy_crossbow",
+      "required": false
+    }
+  ]
+}

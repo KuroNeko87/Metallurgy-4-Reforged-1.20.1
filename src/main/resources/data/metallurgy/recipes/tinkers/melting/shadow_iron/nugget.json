@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/shadow_iron"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_shadow_iron"
+  },
+  "temperature": 800,
+  "time": 20,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:nuggets/shadow_iron"
+    }
+  ]
+}

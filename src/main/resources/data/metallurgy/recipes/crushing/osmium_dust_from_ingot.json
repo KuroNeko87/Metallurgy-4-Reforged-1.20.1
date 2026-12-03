@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/osmium"
+  },
+  "result": {
+    "item": "metallurgy:osmium_dust"
+  },
+  "experience": 0.0
+}

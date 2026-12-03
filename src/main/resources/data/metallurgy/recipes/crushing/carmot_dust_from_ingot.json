@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/carmot"
+  },
+  "result": {
+    "item": "metallurgy:carmot_dust"
+  },
+  "experience": 0.0
+}

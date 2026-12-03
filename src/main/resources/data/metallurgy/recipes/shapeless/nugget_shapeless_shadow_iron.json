@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/shadow_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:shadow_iron_nugget",
+    "count": 9
+  }
+}

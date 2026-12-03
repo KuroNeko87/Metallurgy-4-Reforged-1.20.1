@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/sanguinite"
+    },
+    {
+      "tag": "forge:ingots/alduorite"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "metallurgy:etherium_ingot"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

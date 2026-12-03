@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:molten_lemurite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:flowing_molten_lemurite",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_battle_hammer",
+      "required": false
+    }
+  ]
+}

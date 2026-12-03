@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/inolashite"
+  },
+  "result": {
+    "item": "metallurgy:inolashite_dust"
+  },
+  "experience": 0.0
+}

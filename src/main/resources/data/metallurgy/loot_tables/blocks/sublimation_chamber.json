@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "metallurgy:sublimation_chamber",
+          "functions": [
+            {
+              "function": "minecraft:copy_nbt",
+              "source": "block_entity",
+              "ops": [
+                {
+                  "source": "Items",
+                  "target": "BlockEntityTag.Items",
+                  "op": "replace"
+                },
+                {
+                  "source": "FuelTime",
+                  "target": "BlockEntityTag.FuelTime",
+                  "op": "replace"
+                },
+                {
+                  "source": "ActiveTime",
+                  "target": "BlockEntityTag.ActiveTime",
+                  "op": "replace"
+                },
+                {
+                  "source": "Effect",
+                  "target": "BlockEntityTag.Effect",
+                  "op": "replace"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "metallurgy:blocks/sublimation_chamber"
+}

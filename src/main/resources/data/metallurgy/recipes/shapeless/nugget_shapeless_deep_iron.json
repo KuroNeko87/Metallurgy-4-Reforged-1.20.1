@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/deep_iron"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:deep_iron_nugget",
+    "count": 9
+  }
+}

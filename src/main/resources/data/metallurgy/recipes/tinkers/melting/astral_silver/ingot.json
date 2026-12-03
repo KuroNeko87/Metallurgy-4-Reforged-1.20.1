@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/astral_silver"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_astral_silver"
+  },
+  "temperature": 800,
+  "time": 60,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:ingots/astral_silver"
+    }
+  ]
+}

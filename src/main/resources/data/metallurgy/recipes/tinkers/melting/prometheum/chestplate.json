@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:prometheum_chestplate"
+  },
+  "result": {
+    "amount": 720,
+    "tag": "forge:molten_prometheum",
+    "unit_size": 10
+  },
+  "temperature": 600,
+  "time": 160,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

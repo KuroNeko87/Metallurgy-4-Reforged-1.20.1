@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/platinum"
+    },
+    {
+      "tag": "forge:dusts/kalendrite"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:amordrine_dust",
+    "count": 2
+  }
+}

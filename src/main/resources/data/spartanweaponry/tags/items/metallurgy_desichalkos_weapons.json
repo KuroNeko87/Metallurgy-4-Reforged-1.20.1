@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:desichalkos_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_scythe",
+      "required": false
+    }
+  ]
+}

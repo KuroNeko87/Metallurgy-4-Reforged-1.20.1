@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:raw_materials/astral_silver"
+    }
+  },
+  "result": {
+    "item": "metallurgy:raw_astral_silver_block"
+  }
+}

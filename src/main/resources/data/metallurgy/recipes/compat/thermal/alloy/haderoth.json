@@ -1,0 +1,40 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/mithril"
+        },
+        {
+          "tag": "forge:dusts/mithril"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "value": [
+        {
+          "tag": "forge:ingots/rubracium"
+        },
+        {
+          "tag": "forge:dusts/rubracium"
+        }
+      ],
+      "count": 2
+    }
+  ],
+  "result": [
+    {
+      "item": "metallurgy:haderoth_ingot",
+      "count": 3
+    }
+  ],
+  "energy": 12000,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ]
+}

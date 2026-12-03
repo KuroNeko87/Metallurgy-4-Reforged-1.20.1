@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:adamantine_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:amordrine_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:angmallen_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:astral_silver_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:atlarus_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:brass_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:carmot_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deep_iron_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:desichalkos_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:etherium_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:eximite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:haderoth_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:hepatizon_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ignatius_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:inolashite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:kalendrite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:krik_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:midasium_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:oureclase_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:prometheum_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:quicksilver_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sanguinite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_iron_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:shadow_steel_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vyroxeres_longbow",
+      "required": false
+    }
+  ]
+}

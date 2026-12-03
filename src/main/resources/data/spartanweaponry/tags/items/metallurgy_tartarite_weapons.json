@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:tartarite_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:tartarite_scythe",
+      "required": false
+    }
+  ]
+}

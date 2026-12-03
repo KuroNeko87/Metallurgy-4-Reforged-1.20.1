@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "tag": "forge:ingots/mithril"
+  },
+  "input1": {
+    "base_ingredient": {
+      "tag": "forge:ingots/rubracium"
+    },
+    "count": 2
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:ingots/haderoth"
+    },
+    "count": 3
+  },
+  "time": 200,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

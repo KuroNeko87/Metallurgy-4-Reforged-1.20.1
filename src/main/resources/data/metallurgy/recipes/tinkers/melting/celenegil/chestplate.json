@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:damagable_melting",
+  "ingredient": {
+    "item": "metallurgy:celenegil_chestplate"
+  },
+  "result": {
+    "amount": 720,
+    "tag": "forge:molten_celenegil",
+    "unit_size": 10
+  },
+  "temperature": 1000,
+  "time": 160,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

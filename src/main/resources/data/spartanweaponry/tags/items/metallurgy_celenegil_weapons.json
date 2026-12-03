@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:celenegil_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_longsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_katana",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_saber",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_rapier",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_greatsword",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_warhammer",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_spear",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_halberd",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_pike",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_lance",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_longbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_tomahawk",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_javelin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_boomerang",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_battleaxe",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_glaive",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "metallurgy:celenegil_scythe",
+      "required": false
+    }
+  ]
+}

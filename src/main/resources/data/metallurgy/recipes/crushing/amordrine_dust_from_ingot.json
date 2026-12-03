@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/amordrine"
+  },
+  "result": {
+    "item": "metallurgy:amordrine_dust"
+  },
+  "experience": 0.0
+}

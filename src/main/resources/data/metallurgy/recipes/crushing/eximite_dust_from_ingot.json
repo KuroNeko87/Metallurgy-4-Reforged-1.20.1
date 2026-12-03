@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ingots/eximite"
+  },
+  "result": {
+    "item": "metallurgy:eximite_dust"
+  },
+  "experience": 0.0
+}

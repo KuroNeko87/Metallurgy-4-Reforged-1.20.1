@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/atlarus"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:atlarus_nugget",
+    "count": 9
+  }
+}

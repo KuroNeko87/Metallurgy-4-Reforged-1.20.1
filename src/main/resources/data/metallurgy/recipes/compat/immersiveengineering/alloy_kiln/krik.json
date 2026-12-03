@@ -1,0 +1,22 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "tag": "forge:ingots/lutetium"
+  },
+  "input1": {
+    "tag": "forge:ingots/osmium"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:ingots/krik"
+    },
+    "count": 2
+  },
+  "time": 200,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

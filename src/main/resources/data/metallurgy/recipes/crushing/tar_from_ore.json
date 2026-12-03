@@ -1,0 +1,11 @@
+{
+  "type": "metallurgy:crushing",
+  "ingredient": {
+    "tag": "forge:ores/tar"
+  },
+  "result": {
+    "item": "metallurgy:tar",
+    "count": 4
+  },
+  "experience": 0.75
+}

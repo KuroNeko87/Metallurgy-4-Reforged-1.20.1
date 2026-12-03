@@ -1,0 +1,24 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 90,
+      "tag": "forge:molten_mithril"
+    },
+    {
+      "amount": 180,
+      "tag": "forge:molten_rubracium"
+    }
+  ],
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_haderoth"
+  },
+  "temperature": 1100,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "metallurgy:sublimation",
+  "ingredient": {
+    "tag": "forge:storage_blocks/black_steel"
+  },
+  "count": 3,
+  "effect": "minecraft:resistance",
+  "duration": 18000,
+  "amplifier": 0
+}

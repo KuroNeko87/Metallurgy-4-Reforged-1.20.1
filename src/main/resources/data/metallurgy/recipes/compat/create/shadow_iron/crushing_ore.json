@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:ores/shadow_iron"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "metallurgy:shadow_iron_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "metallurgy:shadow_iron_dust"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

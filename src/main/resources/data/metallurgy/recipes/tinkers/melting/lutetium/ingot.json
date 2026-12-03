@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/lutetium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_lutetium"
+  },
+  "temperature": 1100,
+  "time": 60,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tconstruct"
+    },
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:ingots/lutetium"
+    }
+  ]
+}

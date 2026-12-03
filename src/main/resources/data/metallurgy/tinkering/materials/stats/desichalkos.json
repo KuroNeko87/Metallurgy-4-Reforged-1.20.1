@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 2232,
+      "melee_attack": 3.7,
+      "mining_speed": 10.0,
+      "mining_tier": "metallurgy:desichalkos"
+    },
+    "tconstruct:handle": {
+      "durability": 0.25,
+      "melee_damage": 0.09,
+      "melee_speed": -0.05,
+      "mining_speed": 0.06
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "accuracy": 0.05,
+      "draw_speed": -0.09,
+      "durability": 2232,
+      "velocity": 0.09
+    },
+    "tconstruct:grip": {
+      "accuracy": 0.0,
+      "durability": 0.25,
+      "melee_damage": 3.7
+    }
+  }
+}

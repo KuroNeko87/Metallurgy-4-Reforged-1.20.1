@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/rubracium"
+    },
+    {
+      "tag": "forge:dusts/rubracium"
+    },
+    {
+      "tag": "forge:dusts/mithril"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:haderoth_dust",
+    "count": 3
+  }
+}
