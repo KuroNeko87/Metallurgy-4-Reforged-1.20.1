@@ -493,6 +493,8 @@ exec(open(Path(__file__).with_name("advancements.py"), encoding="utf-8").read())
 exec(open(Path(__file__).with_name("spartan.py"), encoding="utf-8").read())
 exec(open(Path(__file__).with_name("tinkers.py"), encoding="utf-8").read())
 exec(open(Path(__file__).with_name("machines_compat.py"), encoding="utf-8").read())
+exec(open(Path(__file__).with_name("farmersdelight.py"), encoding="utf-8").read())
+exec(open(Path(__file__).with_name("lso.py"), encoding="utf-8").read())
 
 # ---------------------------------------------------------------- tags output
 for (ns, kind, path), values in sorted(tags.items()):

@@ -13,6 +13,7 @@ import it.hurts.metallurgy_reforged.block.ModBlocks;
 import it.hurts.metallurgy_reforged.block.OreVariant;
 import it.hurts.metallurgy_reforged.fluid.ModFluids;
 import it.hurts.metallurgy_reforged.gadget.Gadgets;
+import it.hurts.metallurgy_reforged.integration.farmersdelight.FarmersDelightCompat;
 import it.hurts.metallurgy_reforged.integration.spartan.SpartanWeapons;
 import it.hurts.metallurgy_reforged.integration.tinkers.MoltenMetals;
 import it.hurts.metallurgy_reforged.item.tool.ToolType;
@@ -73,7 +74,10 @@ public final class ModTabs {
 				for (ToolType type : ToolType.values())
 					if (metal.getTool(type) != null)
 						out.accept(metal.getTool(type));
-			}, out -> SpartanWeapons.items().forEach(item -> out.accept(item.get())));
+			}, out -> {
+				SpartanWeapons.items().forEach(item -> out.accept(item.get()));
+				FarmersDelightCompat.items().forEach(item -> out.accept(item.get()));
+			});
 
 	public static final RegistryObject<CreativeModeTab> ARMOR = tab("armor",
 			() -> ModMetals.ADAMANTINE.getArmor(ArmorItem.Type.CHESTPLATE), (metal, out) -> {

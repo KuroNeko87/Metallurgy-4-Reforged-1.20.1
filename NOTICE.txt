@@ -12,3 +12,5 @@ This jar contains textures derived from third-party projects. Each was recoloure
   Apache License 2.0 (META-INF/licenses/SpartanWeaponry-Apache-2.0.txt).
 - Tinkers' Construct tool part textures: recoloured from Tinkers' Construct by SlimeKnights,
   MIT License (META-INF/licenses/TinkersConstruct-MIT.txt).
+- Farmer's Delight knife textures: recoloured from Farmer's Delight's iron knife by vectorwing,
+  MIT License (META-INF/licenses/FarmersDelight-MIT.txt).

@@ -22,6 +22,11 @@ minecraft {
             workingDirectory project.file('run')
             property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'debug'
+            // Optional mods with mixins (Farmer's Delight, Spartan Weaponry, LSO...) ship SRG-named refmaps.
+            // The dev client runs on official (Mojang) names, so mixin must remap those refmaps at launch,
+            // otherwise their injections can't find targets (e.g. FD's KeepRichSoilGiantTreeMixin).
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
             mods {
                 "${mod_id}" {
                     source sourceSets.main
@@ -66,10 +71,15 @@ dependencies {
     compileOnly fg.deobf("curse.maven:spartan-weaponry-278141:${spartan_weaponry_file}")
     compileOnly fg.deobf("slimeknights.mantle:Mantle:${minecraft_version}-${mantle_version}")
     compileOnly fg.deobf("slimeknights.tconstruct:TConstruct:${minecraft_version}-${tinkers_version}")
+    // Farmer's Delight: compiled against for the knives (KnifeItem); optional for players
+    compileOnly fg.deobf("curse.maven:farmers-delight-398521:${farmers_delight_file}")
+    // Legendary Survival Overhaul is integrated through data files only, so it is never on the compile classpath
     if (project.hasProperty('withIntegrations')) {
         runtimeOnly fg.deobf("curse.maven:spartan-weaponry-278141:${spartan_weaponry_file}")
         runtimeOnly fg.deobf("slimeknights.mantle:Mantle:${minecraft_version}-${mantle_version}")
         runtimeOnly fg.deobf("slimeknights.tconstruct:TConstruct:${minecraft_version}-${tinkers_version}")
+        runtimeOnly fg.deobf("curse.maven:farmers-delight-398521:${farmers_delight_file}")
+        runtimeOnly fg.deobf("curse.maven:legendary-survival-overhaul-840254:${lso_file}")
     }
 }
 
@@ -105,6 +115,7 @@ tasks.named('jar', Jar).configure {
     from('tools/dynaores/LICENSE-LGPL-2.1.txt') { into 'META-INF/licenses'; rename { 'DynamicRawOres-LGPL-2.1.txt' } }
     from('tools/spartan/LICENSE-SpartanWeaponry') { into 'META-INF/licenses'; rename { 'SpartanWeaponry-Apache-2.0.txt' } }
     from('tools/tinkers/LICENSE-TinkersConstruct') { into 'META-INF/licenses'; rename { 'TinkersConstruct-MIT.txt' } }
+    from('tools/farmersdelight/LICENSE-FarmersDelight') { into 'META-INF/licenses'; rename { 'FarmersDelight-MIT.txt' } }
     from('NOTICE.txt') { into 'META-INF' }
     finalizedBy 'reobfJar'
 }

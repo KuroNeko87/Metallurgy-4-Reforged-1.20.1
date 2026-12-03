@@ -25,7 +25,7 @@ public class AlloyingCategory extends MachineCategory<AlloyingRecipe> {
 
 	public AlloyingCategory(IGuiHelper gui)
 	{
-		super(gui, MetallurgyJeiPlugin.ALLOYING, "block.metallurgy.alloyer", ModMachines.ALLOYER.get(), 116, 44);
+		super(gui, MetallurgyJeiPlugin.ALLOYING, "block.metallurgy.alloyer", ModMachines.ALLOYER.get(), 116, 44, 49, 1);
 	}
 
 	private static List<ItemStack> stacks(Ingredient ingredient, int count)
@@ -47,7 +47,7 @@ public class AlloyingCategory extends MachineCategory<AlloyingRecipe> {
 		slot(graphics, 1, 1);
 		slot(graphics, 23, 1);
 		slot(graphics, 81, 1);
-		arrow(graphics, 49, 1);
+		arrow(graphics);
 		flame(graphics, 13, 21);
 		experience(graphics, recipe.getExperience(), 46, 24);
 	}

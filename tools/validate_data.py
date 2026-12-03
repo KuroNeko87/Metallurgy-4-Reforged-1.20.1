@@ -209,6 +209,46 @@ for p in (D / NS / "forge/biome_modifier").glob("*.json"):
         if not (wg / "placed_feature" / (rl(f)[1] + ".json")).exists():
             issues["biome modifier -> missing placed feature"].append(f"{p.name} -> {f}")
 
+# Farmer's Delight: the knife list in the generator must match the one the Java code registers
+import re
+fd_java = (RES.parent / "java/it/hurts/metallurgy_reforged/integration/farmersdelight/FarmersDelightCompat.java")
+fd_py = Path(__file__).with_name("farmersdelight.py")
+if fd_java.exists() and fd_py.exists():
+    jm = re.search(r"KNIFE_METALS\s*=\s*List\.of\(([^)]*)\)", fd_java.read_text(encoding="utf-8"))
+    pm = re.search(r"FD_KNIFE_METALS\s*=\s*\[([^\]]*)\]", fd_py.read_text(encoding="utf-8"))
+    jl, pl = (re.findall(r'"([a-z_]+)"', m.group(1)) if m else None for m in (jm, pm))
+    if jl != pl:
+        issues["farmer's delight knife list differs between Java and generator"].append(f"{jl} vs {pl}")
+    for m in jl or []:
+        if f"{m}_knife" not in items:
+            issues["farmer's delight knife without item model"].append(m)
+
+# Legendary Survival Overhaul data (schemas from LSO 2.4.7: JsonTemperatureResistance, JsonPropertyValue list,
+# JsonTemperatureFuelItem). LSO keys files by the namespace folder + file path.
+LSO_ITEM_KEYS = {"temperature", "heat_resistance", "cold_resistance", "thermal_resistance"}
+for p in sorted(D.glob("*/legendarysurvivaloverhaul/temperature/**/*.json")):
+    o, rel = data[p], p.relative_to(D)
+    ns, kind = rel.parts[0], rel.parts[3]
+    ref = f"{ns}:{p.stem}"
+    if kind == "items":
+        if not isinstance(o, dict) or set(o) - LSO_ITEM_KEYS or not all(isinstance(v, (int, float)) for v in o.values()):
+            issues["lso item entry malformed"].append(str(rel))
+        if ns == NS and p.stem not in items:
+            issues["lso entry for unknown item"].append(ref)
+    elif kind == "blocks":
+        if not isinstance(o, list) or not all(isinstance(e, dict) and isinstance(e.get("temperature"), (int, float))
+                                              and isinstance(e.get("properties", {}), dict) for e in o):
+            issues["lso block entry malformed"].append(str(rel))
+        if ns == NS and p.stem not in blocks:
+            issues["lso entry for unknown block"].append(ref)
+    elif kind == "fuel_items":
+        if not isinstance(o, dict) or o.get("thermal_type") not in ("HEATING", "COOLING") or not isinstance(o.get("duration"), int):
+            issues["lso fuel entry malformed"].append(str(rel))
+        if ns == NS and p.stem not in items:
+            issues["lso entry for unknown item"].append(ref)
+    else:
+        issues["lso folder not checked"].append(str(rel))
+
 total = sum(len(v) for v in issues.values())
 print(f"validate_data: {len(data)} files, {len(blocks)} blockstates, {len(items)} item models, {total} problem(s)")
 for k, v in sorted(issues.items()):

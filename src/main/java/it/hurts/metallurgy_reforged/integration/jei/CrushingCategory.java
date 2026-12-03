@@ -20,7 +20,7 @@ public class CrushingCategory extends MachineCategory<CrushingRecipe> {
 
 	public CrushingCategory(IGuiHelper gui)
 	{
-		super(gui, MetallurgyJeiPlugin.CRUSHING, "block.metallurgy.crusher", ModMachines.CRUSHER.get(), 100, 44);
+		super(gui, MetallurgyJeiPlugin.CRUSHING, "block.metallurgy.crusher", ModMachines.CRUSHER.get(), 100, 44, 27, 1);
 	}
 
 	@Override
@@ -35,7 +35,7 @@ public class CrushingCategory extends MachineCategory<CrushingRecipe> {
 	{
 		slot(graphics, 1, 1);
 		slot(graphics, 61, 1);
-		arrow(graphics, 27, 1);
+		arrow(graphics);
 		flame(graphics, 2, 21);
 		experience(graphics, recipe.getExperience(), 26, 24);
 	}

@@ -74,6 +74,8 @@ GADGET_EN = {
     "tooltip.metallurgy.ore_detector_metal": "Metal %s: %s",
     "tooltip.metallurgy.electrum_magnet_cycle": "Sneak + use to change mode",
     # JEI information pages
+    "jei.metallurgy.process_time": "Processing time: %s s (%s ticks)",
+    "jei.metallurgy.fuel_speed": "%s: %sx speed",
     "jei.metallurgy.info.tar": "Liquid Tar forms lakes in the Overworld. A tar source block with no other tar source next to it slowly cools down into Tar Ore, which drops Tar and sometimes Bitumen. Tar is a weak fuel; Bitumen makes roads.",
     "jei.metallurgy.info.thermite": "Powerful furnace fuels. In Metallurgy machines Thermite also doubles the speed and Infused Ignatius triples it. The amount of items they smelt can be changed in metallurgy-common.toml.",
     "jei.metallurgy.info.lemurite_shield": "Hold right click to block and become invisible: mobs lose track of you and other players can't see you. It can be held up for 10 seconds; the longer you use it, the longer the cooldown.",

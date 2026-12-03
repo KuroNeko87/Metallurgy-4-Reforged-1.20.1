@@ -1,6 +1,6 @@
 # Metallurgy 4: Reforged (1.20.1 Forge): Integration Roadmap
 
-Status: **Phase 1 complete. Waiting for approval. No integration code has been written yet.**
+Status: **Approved 2026-12-02 (all defaults). Phases 2–4 implemented; not yet compiled or tested in game.**
 Date: 2026-12-02
 
 ## 0. Scope decision

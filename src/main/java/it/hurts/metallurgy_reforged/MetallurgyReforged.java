@@ -15,6 +15,7 @@ import it.hurts.metallurgy_reforged.effect.MetallurgyEffects;
 import it.hurts.metallurgy_reforged.entity.ModEntities;
 import it.hurts.metallurgy_reforged.fluid.ModFluids;
 import it.hurts.metallurgy_reforged.gadget.Gadgets;
+import it.hurts.metallurgy_reforged.integration.farmersdelight.FarmersDelightCompat;
 import it.hurts.metallurgy_reforged.integration.spartan.SpartanWeapons;
 import it.hurts.metallurgy_reforged.integration.tinkers.TinkersCompat;
 import it.hurts.metallurgy_reforged.item.ModItems;
@@ -59,6 +60,7 @@ public class MetallurgyReforged {
 		ModFluids.init();
 		Gadgets.init();
 		SpartanWeapons.init();
+		FarmersDelightCompat.init();
 		TinkersCompat.init(modBus);
 		MetallurgyEffects.init();
 		MetallurgyNetwork.register();

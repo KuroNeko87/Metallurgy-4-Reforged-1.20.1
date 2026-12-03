@@ -7,10 +7,15 @@
 
 package it.hurts.metallurgy_reforged.integration.jei;
 
+import it.hurts.metallurgy_reforged.item.FuelItem;
+import it.hurts.metallurgy_reforged.machine.FueledMachineBlockEntity;
+import it.hurts.metallurgy_reforged.registry.ModMachines;
+import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
 import mezz.jei.api.gui.drawable.IDrawableAnimated;
 import mezz.jei.api.gui.drawable.IDrawableStatic;
 import mezz.jei.api.helpers.IGuiHelper;
+import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import net.minecraft.ChatFormatting;
@@ -32,9 +37,12 @@ public abstract class MachineCategory<T> implements IRecipeCategory<T> {
 	private final IDrawable background, icon, slot;
 	private final IDrawableStatic emptyArrow, emptyFlame;
 	private final IDrawableAnimated arrow, flame;
+	private final int arrowX, arrowY;
 
-	protected MachineCategory(IGuiHelper gui, RecipeType<T> type, String titleKey, ItemLike machine, int width, int height)
+	protected MachineCategory(IGuiHelper gui, RecipeType<T> type, String titleKey, ItemLike machine, int width, int height, int arrowX, int arrowY)
 	{
+		this.arrowX = arrowX;
+		this.arrowY = arrowY;
 		this.gui = gui;
 		this.type = type;
 		this.title = Component.translatable(titleKey);
@@ -77,10 +85,24 @@ public abstract class MachineCategory<T> implements IRecipeCategory<T> {
 		slot.draw(graphics, x - 1, y - 1);
 	}
 
-	protected void arrow(GuiGraphics graphics, int x, int y)
+	protected void arrow(GuiGraphics graphics)
 	{
-		emptyArrow.draw(graphics, x, y);
-		arrow.draw(graphics, x, y);
+		emptyArrow.draw(graphics, arrowX, arrowY);
+		arrow.draw(graphics, arrowX, arrowY);
+	}
+
+	/** Hovering the progress arrow shows the processing time and the fuel speed boosts (read from the machine and fuel items) */
+	@Override
+	public void getTooltip(ITooltipBuilder tooltip, T recipe, IRecipeSlotsView slots, double mouseX, double mouseY)
+	{
+		if (mouseX < arrowX || mouseX >= arrowX + 24 || mouseY < arrowY || mouseY >= arrowY + 17)
+			return;
+		int ticks = FueledMachineBlockEntity.TOTAL_PROCESS_TIME;
+		tooltip.add(Component.translatable("jei.metallurgy.process_time", ticks / 20F, ticks));
+		for (var fuel : ModMachines.fuels())
+			if (fuel.get() instanceof FuelItem item && item.getMachineSpeedBoost() > 1)
+				tooltip.add(Component.translatable("jei.metallurgy.fuel_speed", fuel.get().getDescription(), item.getMachineSpeedBoost())
+						.withStyle(ChatFormatting.GRAY));
 	}
 
 	protected void flame(GuiGraphics graphics, int x, int y)

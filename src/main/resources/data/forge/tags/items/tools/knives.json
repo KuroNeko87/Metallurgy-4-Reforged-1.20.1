@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "metallurgy:bronze_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:silver_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:electrum_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:steel_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:damascus_steel_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:black_steel_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:platinum_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:mithril_knife",
+      "required": false
+    },
+    {
+      "id": "metallurgy:adamantine_knife",
+      "required": false
+    }
+  ]
+}
