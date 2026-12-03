@@ -9,15 +9,15 @@ Bug reports for this port: https://github.com/KuroNeko87 (not the original autho
 - Raw ore item textures: [Dynamic Raw Ores](https://github.com/SmileycorpMC/dynaores) by SmileycorpMC (LGPL-2.1),
   see `tools/dynaores/`. Raw ore block textures are recoloured from its greyscale block by the asset generator.
 - Spartan Weaponry weapon textures recoloured from Spartan Weaponry (Apache-2.0), Tinkers' Construct part textures
-  recoloured from Tinkers' Construct (MIT). The jar carries every licence text in `META-INF/` (`LICENSE`,
+  recoloured from Tinkers' Construct (MIT), Farmer's Delight knife textures recoloured from Farmer's Delight (MIT). The jar carries every licence text in `META-INF/` (`LICENSE`,
   `NOTICE.txt`, `licenses/`).
 
 ## Build / run
 - Java 17 JDK.
 - `gradlew runClient` starts a dev client; `gradlew build` puts the jar in `build/libs/`.
 - First run downloads Minecraft and Forge (can take several minutes).
-- Spartan Weaponry and Tinkers' Construct are only compiled against. Add `-PwithIntegrations` to also load them in
-  the dev client/server (`gradlew runClient -PwithIntegrations`); without it you test the "no optional mods" setup.
+- Spartan Weaponry, Tinkers' Construct and Farmer's Delight are only compiled against (Legendary Survival Overhaul
+  not even that: its integration is data only). Add `-PwithIntegrations` to also load them in the dev client/server (`gradlew runClient -PwithIntegrations`); without it you test the "no optional mods" setup.
 - `gradlew runServer` starts a dedicated server (accept the EULA in `run/eula.txt` the first time).
 
 ## Assets
@@ -143,3 +143,8 @@ weapon model, its own included; that is Spartan Weaponry's message, not a Metall
       alloys), Immersive Engineering (crusher, arc furnace ore/raw/dust processing, alloy kiln and arc furnace alloys).
       Metals/alloys the mod already handles through forge tags are skipped (e.g. Create's own tin/zinc/silver/osmium/
       platinum crushing, Mekanism's tin/osmium, IE's bronze/electrum/steel/brass alloys). Alloys use the alloyer ratios.
+- [x] M10 JEI, Farmer's Delight, Legendary Survival Overhaul (see `INTEGRATION_ROADMAP.md` and `integration/`):
+      JEI click areas, recipe transfer, processing-time tooltips, Tartarite Paragon examples and anvil repair pages;
+      10 Farmer's Delight knives (bronze, silver, electrum, steel, damascus steel, black steel, platinum, orichalcum,
+      mithril, adamantine) and the lit alloyer/crusher as cooking heat sources; LSO temperature data (machines,
+      thermite/ignatius heater fuel, themed armour resistances). Ponder, Epic Fight and Better Combat: not planned.
