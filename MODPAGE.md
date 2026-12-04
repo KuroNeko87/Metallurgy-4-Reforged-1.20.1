@@ -25,5 +25,6 @@ None of these are required. Each integration only switches on when its mod is in
 Minecraft 1.20.1 and Forge 47.3 or newer. Install it on both the server and the client.
 
 ## Licence and credits
+- The 1.20.1 code was written with AI assistance (Anthropic's Claude), directed and play-tested by KuroNeko87. Textures, sounds and design are the original Metallurgy 4: Reforged team's.
 - Licence: GPL-3.0, the same as the original. Source: https://github.com/KuroNeko87
 - Some textures are recoloured from Dynamic Raw Ores (LGPL-2.1), Spartan Weaponry (Apache-2.0), Tinkers' Construct (MIT) and Farmer's Delight (MIT). Their licences are included in the jar.
